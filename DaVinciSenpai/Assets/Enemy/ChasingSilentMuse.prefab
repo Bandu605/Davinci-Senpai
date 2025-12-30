@@ -1,0 +1,233 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &9136069753303032522
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: daea30edcc93dca4ea3a84787061f253, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.7
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: daea30edcc93dca4ea3a84787061f253, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.7
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: daea30edcc93dca4ea3a84787061f253, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.7
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: daea30edcc93dca4ea3a84787061f253, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 490.54343
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: daea30edcc93dca4ea3a84787061f253, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: daea30edcc93dca4ea3a84787061f253, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 535.76
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: daea30edcc93dca4ea3a84787061f253, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: daea30edcc93dca4ea3a84787061f253, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: daea30edcc93dca4ea3a84787061f253, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: daea30edcc93dca4ea3a84787061f253, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: daea30edcc93dca4ea3a84787061f253, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: daea30edcc93dca4ea3a84787061f253, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: daea30edcc93dca4ea3a84787061f253, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: daea30edcc93dca4ea3a84787061f253, type: 3}
+      propertyPath: m_Name
+      value: ChasingSilentMuse
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: daea30edcc93dca4ea3a84787061f253, type: 3}
+      propertyPath: m_TagString
+      value: Interactable
+      objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: daea30edcc93dca4ea3a84787061f253, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: bfa47754ca18af94994e1b816f9f27fb, type: 2}
+    - target: {fileID: 5866666021909216657, guid: daea30edcc93dca4ea3a84787061f253, type: 3}
+      propertyPath: m_AnimatePhysics
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: daea30edcc93dca4ea3a84787061f253, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: daea30edcc93dca4ea3a84787061f253, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8701708583301055831}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: daea30edcc93dca4ea3a84787061f253, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7743092468902733641}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: daea30edcc93dca4ea3a84787061f253, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 770953436491045932}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: daea30edcc93dca4ea3a84787061f253, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1494837560701685350}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: daea30edcc93dca4ea3a84787061f253, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8644126625291018931}
+  m_SourcePrefab: {fileID: 100100000, guid: daea30edcc93dca4ea3a84787061f253, type: 3}
+--- !u!1 &8217027358362460059 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: daea30edcc93dca4ea3a84787061f253, type: 3}
+  m_PrefabInstance: {fileID: 9136069753303032522}
+  m_PrefabAsset: {fileID: 0}
+--- !u!54 &8701708583301055831
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8217027358362460059}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 84
+  m_CollisionDetection: 0
+--- !u!65 &7743092468902733641
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8217027358362460059}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 2, z: 1}
+  m_Center: {x: 0, y: 1, z: 0}
+--- !u!135 &770953436491045932
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8217027358362460059}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1494837560701685350
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8217027358362460059}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b68c9c9743cd6c8419865854886aba5a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RoamingEnemy
+  enemyParty: 050000000100000003000000
+  triggerRadius: 2
+  autoTriggerOnPlayerEnter: 1
+  battleStarted: 0
+--- !u!114 &8644126625291018931
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8217027358362460059}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 528b476c985269e48a271417a6e3aaa5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChasingEnemy
+  roaming: {fileID: 0}
+  roamingTrigger: {fileID: 0}
+  player: {fileID: 0}
+  animator: {fileID: 0}
+  isWalking: IsWalking
+  isRunning: IsRunning
+  isSleeping: IsSleeping
+  viewDistance: 10
+  fovDegrees: 90
+  obstacleVisionMask:
+    serializedVersion: 2
+    m_Bits: 0
+  chaseSpeed: 6.5
+  battleDistance: 2
+  rotateSpeed: 520
+  chaseMemorySeconds: 1.5
+  sphereRadius: 0.35
+  forwardCheckDistance: 1
+  obstacleMoveMask:
+    serializedVersion: 2
+    m_Bits: 193
+  patrolSpeed: 1.6
+  turnSpeed: 240
+  changeDirMinSeconds: 1.2
+  changeDirMaxSeconds: 2.5
+  recoverPauseSeconds: 0.25
+  scanStepDegrees: 20
+  scanDistance: 1.2
+  debugLogs: 1
