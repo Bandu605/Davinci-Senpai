@@ -1,93 +1,85 @@
-#🎮 GameDev Project – JRPG
-This repository contains the Game Development project.
+# 🎮 GameDev Project – JRPG
 
-The project is a JRPG (Japanese Role-Playing Game) that combines real-time exploration, turn-based combat, and narrative progression.
+Questo repository contiene il progetto di sviluppo di un videogioco.
 
-#🎨 Project Theme
-The assigned theme for this project was "Paintings".
+Il progetto è un JRPG (Gioco di Ruolo Giapponese) che combina esplorazione in tempo reale, combattimento a turni e progressione narrativa.
 
-Based on this theme, the project draws inspiration from classical art, with a particular focus on Leonardo da Vinci and Renaissance symbolism.
-Art, paintings, and artistic concepts are integrated into the game's world, characters, and narrative structure, influencing both the visual identity and the thematic direction of the experience.
+## 🎨 Tema del Progetto
 
-#📥 How to Get the Game
-Due to the large file size, the playable builds are hosted on Google Drive.
+Il tema assegnato per questo progetto era **"Dipinti"**.
 
-You can download the latest build from the following link:
+Sulla base di questo tema, il progetto trae ispirazione dall'arte classica, con un particolare focus su Leonardo da Vinci e sul simbolismo rinascimentale.
+L'arte, i dipinti e i concetti artistici sono integrati nel mondo, nei personaggi e nella struttura narrativa del gioco, influenzando sia l'identità visiva che la direzione tematica dell'esperienza.
 
-#🔗 Download Game Builds Here
-In the Google Drive folder (https://drive.google.com/drive/folders/19pqcm7IyklUL0v1TT7oNvnPnkpWAbrVd?usp=sharing), you will find two platform-specific versions:
+## 📥 Come Ottenere il Gioco
 
-Windows/ – Windows build (contains .exe file)
+A causa delle grandi dimensioni dei file, le build giocabili sono ospitate su Google Drive.
 
-Linux/ – Linux build
+È possibile scaricare l'ultima build dal seguente link:
 
-##🪟 Windows Instructions
-Download the entire Windows folder from Google Drive
+### 🔗 Scarica le Build del Gioco Qui
 
-Run the .exe file inside the folder
+Nella cartella Google Drive ([https://drive.google.com/drive/folders/19pqcm7IyklUL0v1TT7oNvnPnkpWAbrVd?usp=sharing](https://drive.google.com/drive/folders/19pqcm7IyklUL0v1TT7oNvnPnkpWAbrVd?usp=sharing)), troverai due versioni specifiche per piattaforma:
 
-##🐧 Linux Instructions
-Download the entire Linux folder from Google Drive
+*   **Windows/** – Build per Windows (contiene il file .exe)
+*   **Linux/** – Build per Linux
 
-If required, make the file executable:
+#### 🪟 Istruzioni per Windows
+1.  Scarica l'intera cartella **Windows** da Google Drive
+2.  Esegui il file **.exe** all'interno della cartella
 
-bash
-chmod +x filename
-Launch the game via terminal or double-click
+#### 🐧 Istruzioni per Linux
+1.  Scarica l'intera cartella **Linux** da Google Drive
+2.  Se necessario, rendi il file eseguibile:
+    ```bash
+    chmod +x nomefile
+    ```
+3.  Avvia il gioco tramite terminale o doppio clic
 
-⚠️ Important: Do not remove or modify files inside the folder structure, as all assets are required for the game to function correctly.
+> **⚠️ Importante:** Non rimuovere o modificare i file all'interno della struttura delle cartelle, poiché tutti gli asset sono necessari per il corretto funzionamento del gioco.
 
-#🕹️ Game Description
-The project is a narrative-driven JRPG, inspired by classic genre conventions.
+## 🕹️ Descrizione del Gioco
 
-The player explores the game world in real time and engages enemies through a turn-based battle system presented in dedicated combat scenes.
+Il progetto è un JRPG guidato dalla narrativa, ispirato alle convenzioni classiche del genere.
 
-Main Features
-🌍 Real-time exploration
+Il giocatore esplora il mondo di gioco in tempo reale e ingaggia i nemici attraverso un sistema di combattimento a turni presentato in scene dedicate.
 
-⚔️ Turn-based combat system
+### Caratteristiche Principali
+*   🌍 **Esplorazione in tempo reale**
+*   ⚔️ **Sistema di combattimento a turni**
+*   🎒 **Sistema di inventario** con equipaggiamento e consumabili
+*   📜 **Sistema di missioni e dialoghi**
+*   🎵 **Gestione audio dinamica**
+*   💾 **Sistema di salvataggio e caricamento**
+*   🧠 **Progressione dei personaggi**
 
-🎒 Inventory system with equipment and consumables
+Il gameplay alterna esplorazione e combattimento, seguendo una narrativa strutturata guidata da missioni ed eventi della storia.
 
-📜 Quest and dialogue system
+## 🧪 Stato del Progetto
 
-🎵 Dynamic audio management
+Questa build rappresenta una versione del progetto sviluppata per scopi accademici.
 
-💾 Save and load system
+Alcune funzionalità potrebbero essere:
 
-🧠 Character progression
+*   Incompiute o in fase di raffinamento
+*   Non completamente bilanciate
+*   Affette da bug minori
 
-Gameplay alternates between exploration and combat, following a structured narrative guided by quests and story events.
+Questi aspetti fanno parte del normale processo di sviluppo e apprendimento.
 
-#🧪 Project Status
-This build represents a project version developed for academic purposes.
+## 📚 Contesto Accademico
 
-Some features may be:
+Questo progetto è stato sviluppato nell'ambito di un corso di Sviluppo di Videogiochi, con l'obiettivo di applicare e dimostrare competenze in:
 
-Incomplete or under refinement
+*   Progettazione di sistemi di gioco
+*   Programmazione del gameplay
+*   Gestione delle scene e degli stati
+*   Integrazione dell'interfaccia utente (UI)
+*   Sistemi audio
+*   Architettura di salvataggio/caricamento
 
-Not fully balanced
+## ✅ Note Finali
 
-Affected by minor bugs
+Il progetto è pensato per essere valutato sia dal punto di vista tecnico che del design, mostrando l'implementazione delle meccaniche fondamentali dei JRPG e l'interpretazione creativa del tema assegnato.
 
-These aspects are part of the standard development and learning process.
-
-#📚 Academic Context
-This project was developed as part of a Game Development course, with the goal of applying and demonstrating skills in:
-
-Game system design
-
-Gameplay programming
-
-Scene and state management
-
-UI integration
-
-Audio systems
-
-Save/load architecture
-
-#✅ Final Notes
-The project is intended to be evaluated from both a technical and design perspective, showcasing the implementation of core JRPG mechanics and the creative interpretation of the assigned theme.
-
-Thank you for your time and consideration.
+Grazie per il vostro tempo e la vostra considerazione.
