@@ -1,0 +1,140 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b12566077bf2ad84d973dffdacf888cb, type: 3}
+  m_Name: VitruvianMan_Guide
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueTree
+  treeID: vitruvian_man_guide
+  treeName: Vitruvian Man - Ready to Find Guide
+  npcName: Vitruvian Man
+  nodes:
+  - nodeID: node_start
+    nodeName: Ready to Find Guide
+    speakerName: Vitruvian Man
+    speakerPortrait: {fileID: 21300000, guid: 970dc8f8da37f054096eb0c7bcfc902b, type: 3}
+    dialogueText: You're ready now we can go and find the "Lady with an Ermine",
+      she's going to be our guide.
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 0
+    nodeType: 1
+    questID: 
+    questEventType: 0
+    choices:
+    - choiceID: choice_yes
+      choiceText: Yes
+      tooltipText: 
+      targetNodeID: node_yes_response
+      choiceColor: 1
+      conditions: []
+      events: []
+    - choiceID: choice_okay
+      choiceText: Okay
+      tooltipText: 
+      targetNodeID: node_yes_response
+      choiceColor: 0
+      conditions: []
+      events: []
+    - choiceID: choice_questions
+      choiceText: Wait, I have more questions
+      tooltipText: 
+      targetNodeID: node_more_questions
+      choiceColor: 0
+      conditions: []
+      events: []
+    conditions: []
+    events: []
+  - nodeID: node_yes_response
+    nodeName: Scene Transition
+    speakerName: Vitruvian Man
+    speakerPortrait: {fileID: 21300000, guid: 970dc8f8da37f054096eb0c7bcfc902b, type: 3}
+    dialogueText: Let's go! The Lady with an Ermine awaits us in the Gallery World.
+      She will be our guide through the corrupted realms.
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 1
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events:
+    - eventType: 10
+      eventKey: ChangeScene
+      eventValue: GalleryScene
+  - nodeID: node_more_questions
+    nodeName: More Questions
+    speakerName: Vitruvian Man
+    speakerPortrait: {fileID: 21300000, guid: 970dc8f8da37f054096eb0c7bcfc902b, type: 3}
+    dialogueText: What else do you wish to know before we embark on this journey?
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 0
+    nodeType: 1
+    questID: 
+    questEventType: 0
+    choices:
+    - choiceID: choice_about_lady
+      choiceText: Tell me about the Lady with an Ermine
+      tooltipText: 
+      targetNodeID: node_about_lady
+      choiceColor: 0
+      conditions: []
+      events: []
+    - choiceID: choice_about_danger
+      choiceText: What dangers await us?
+      tooltipText: 
+      targetNodeID: node_about_danger
+      choiceColor: 0
+      conditions: []
+      events: []
+    - choiceID: choice_ready_now
+      choiceText: I'm ready now, let's go
+      tooltipText: 
+      targetNodeID: node_yes_response
+      choiceColor: 1
+      conditions: []
+      events: []
+    conditions: []
+    events: []
+  - nodeID: node_about_lady
+    nodeName: About Lady with Ermine
+    speakerName: Vitruvian Man
+    speakerPortrait: {fileID: 21300000, guid: 970dc8f8da37f054096eb0c7bcfc902b, type: 3}
+    dialogueText: Cecilia Gallerani - the Lady with an Ermine. She embodies elegance
+      and perception. Her portrait was one of Leonardo's masterpieces from his time
+      in Milan. She can see through illusions and detect falsehoods - a crucial skill
+      against Rac's deceptions.
+    voiceClip: {fileID: 0}
+    nextNodeID: node_more_questions
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_about_danger
+    nodeName: About Dangers
+    speakerName: Vitruvian Man
+    speakerPortrait: {fileID: 21300000, guid: 970dc8f8da37f054096eb0c7bcfc902b, type: 3}
+    dialogueText: Rac has corrupted the Harmonic Towers that maintain balance in
+      this world. The Musician, once a source of inspiration, now spreads dissonance.
+      We must restore harmony before the entire world fades to nothingness.
+    voiceClip: {fileID: 0}
+    nextNodeID: node_more_questions
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []

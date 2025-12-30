@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce8c8f18370c2bf4c9a1fb983d07d70e, type: 3}
+  m_Name: Accelerating Rhythm
+  m_EditorClassIdentifier: Assembly-CSharp::AbilityData
+  Name: Accelerating Rhythm
+  Description: An upbeat tempo that quickens the party's pace.
+  Owner: 4
+  EnemyCharacter: 0
+  Type: 2
+  Effects:
+  - effectType: 6
+    EffectComponentStat:
+      AttributeType: 1
+      Value: 20
+      CalculateType: 0
+    moveAccuracy: 0
+    durationTurns: 3
+    numberOfTargets: 100
+    randomTarget: 0
+    spellVFX: {fileID: 11400000, guid: 43d271258e344a559137957759de2563, type: 2}

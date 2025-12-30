@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce8c8f18370c2bf4c9a1fb983d07d70e, type: 3}
+  m_Name: Geometric Blow
+  m_EditorClassIdentifier: Assembly-CSharp::AbilityData
+  Name: Geometric Blow
+  Description: A powerful strike that can disrupt the enemy's senses.
+  Owner: 2
+  EnemyCharacter: 0
+  Type: 0
+  Effects:
+  - effectType: 0
+    EffectComponentStat:
+      AttributeType: 2
+      Value: 1.5
+      CalculateType: 1
+    moveAccuracy: 0
+    durationTurns: 1
+    numberOfTargets: 1
+    randomTarget: 0
+    spellVFX: {fileID: 11400000, guid: 5bb2f5dd509e4aab82ffb695268f014c, type: 2}
+  - effectType: 7
+    EffectComponentStat:
+      AttributeType: 1
+      Value: -30
+      CalculateType: 0
+    moveAccuracy: 0
+    durationTurns: 1
+    numberOfTargets: 1
+    randomTarget: 0
+    spellVFX: {fileID: 11400000, guid: 5bfc8a86d078477a81b81efcc5e4008f, type: 2}

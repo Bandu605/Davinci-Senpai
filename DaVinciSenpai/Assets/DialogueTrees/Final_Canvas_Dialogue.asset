@@ -1,0 +1,265 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b12566077bf2ad84d973dffdacf888cb, type: 3}
+  m_Name: Final_Canvas_Dialogue
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueTree
+  treeID: final_canvas
+  treeName: Final Canvas - Before Battle
+  npcName: Rac
+  nodes:
+  - nodeID: node_start
+    nodeName: Rac's Triumph
+    speakerName: Rac
+    speakerPortrait: {fileID: 21300000, guid: b1caef08fb849e54caefe2cb70c87061, type: 3}
+    dialogueText: You finished the maze. Predictable. The Disciple always reaches
+      the Master, just as the car reaches its destination.
+    voiceClip: {fileID: 0}
+    nextNodeID: node_shito_demand
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_shito_demand
+    nodeName: Shito's Demand
+    speakerName: Shito
+    speakerPortrait: {fileID: 21300000, guid: 2e1377dc566a5b04f8cb2881cd9c2c72, type: 3}
+    dialogueText: Rac! Let him go!
+    voiceClip: {fileID: 0}
+    nextNodeID: node_rac_explanation
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_rac_explanation
+    nodeName: Rac's Explanation
+    speakerName: Rac
+    speakerPortrait: {fileID: 21300000, guid: b1caef08fb849e54caefe2cb70c87061, type: 3}
+    dialogueText: Let him go? I'm protecting him from himself! Look closely, Shito.
+      Leonardo is not chained by my power alone. He is chained by his own doubt.
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 0
+    nodeType: 1
+    questID: 
+    questEventType: 0
+    choices:
+    - choiceID: choice_emotional
+      choiceText: Leonardo, look at me! We've come for you! Your creations are alive
+        because of your genius!
+      tooltipText: 
+      targetNodeID: node_leonardo_response
+      choiceColor: 1
+      conditions: []
+      events: []
+    - choiceID: choice_motive
+      choiceText: Your game is over, Rac. Why did you really bring me here? Just
+        to watch me fail?
+      tooltipText: 
+      targetNodeID: node_rac_revelation
+      choiceColor: 0
+      conditions: []
+      events: []
+    - choiceID: choice_confidence
+      choiceText: I saw your labyrinth. It was full of corrupted lines, not depth.
+        I see through your illusions now.
+      tooltipText: 
+      targetNodeID: node_art_confrontation
+      choiceColor: 4
+      conditions: []
+      events: []
+    conditions: []
+    events: []
+  - nodeID: node_leonardo_response
+    nodeName: Leonardo's Response
+    speakerName: Leonardo
+    speakerPortrait: {fileID: 21300000, guid: feafe8a770d5bfd4980e98696a1f6e08, type: 3}
+    dialogueText: Shito... I tried to paint the soul of war... but the pigment failed...
+      My design was incomplete...
+    voiceClip: {fileID: 0}
+    nextNodeID: node_lady_defense
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_lady_defense
+    nodeName: Lady's Defense
+    speakerName: Lady with Ermine
+    speakerPortrait: {fileID: 21300000, guid: fb852a66a966cdf4dbdf52b24c8cde3d, type: 3}
+    dialogueText: No, Master! Your failure here was a technicality, not a flaw of
+      the soul!
+    voiceClip: {fileID: 0}
+    nextNodeID: node_shito_art_rebuttal
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_shito_art_rebuttal
+    nodeName: Shito's Art Rebuttal
+    speakerName: Shito
+    speakerPortrait: {fileID: 21300000, guid: 2e1377dc566a5b04f8cb2881cd9c2c72, type: 3}
+    dialogueText: You don't understand the first thing about art! The Sfumato isn't
+      about fading; it's about the connection between things!
+    voiceClip: {fileID: 0}
+    nextNodeID: node_rac_dismissal
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_rac_dismissal
+    nodeName: Rac's Dismissal
+    speakerName: Rac
+    speakerPortrait: {fileID: 21300000, guid: b1caef08fb849e54caefe2cb70c87061, type: 3}
+    dialogueText: Connections are weaknesses, boy. They are the scaffolding I told
+      you to ignore. And weaknesses are what I erase.
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 1
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_rac_revelation
+    nodeName: Rac's Revelation
+    speakerName: Rac
+    speakerPortrait: {fileID: 21300000, guid: b1caef08fb849e54caefe2cb70c87061, type: 3}
+    dialogueText: Why the complexity? Because the Ordeal must be worth the effort!
+      You are Kazuto Shiraishi, the boy who nearly died...
+    voiceClip: {fileID: 0}
+    nextNodeID: node_lady_advice
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_lady_advice
+    nodeName: Lady's Advice
+    speakerName: Lady with Ermine
+    speakerPortrait: {fileID: 21300000, guid: fb852a66a966cdf4dbdf52b24c8cde3d, type: 3}
+    dialogueText: He is testing your will, Shito. He wants your emotional collapse.
+      You must use the Chiaroscuro!
+    voiceClip: {fileID: 0}
+    nextNodeID: node_shito_defiance
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_shito_defiance
+    nodeName: Shito's Defiance
+    speakerName: Shito
+    speakerPortrait: {fileID: 21300000, guid: 2e1377dc566a5b04f8cb2881cd9c2c72, type: 3}
+    dialogueText: I am not an accident, and I am not Fate. I am Shito, and I choose
+      my own finish!
+    voiceClip: {fileID: 0}
+    nextNodeID: node_rac_fury
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_rac_fury
+    nodeName: Rac's Fury
+    speakerName: Rac
+    speakerPortrait: {fileID: 21300000, guid: b1caef08fb849e54caefe2cb70c87061, type: 3}
+    dialogueText: Shadow? I am the only reality left! You will be erased, boy!
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 1
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_art_confrontation
+    nodeName: Art Confrontation
+    speakerName: Rac
+    speakerPortrait: {fileID: 21300000, guid: b1caef08fb849e54caefe2cb70c87061, type: 3}
+    dialogueText: My lines are clear! They are the rules of the drawing that you
+      have broken!
+    voiceClip: {fileID: 0}
+    nextNodeID: node_lady_analysis
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_lady_analysis
+    nodeName: Lady's Analysis
+    speakerName: Lady with Ermine
+    speakerPortrait: {fileID: 21300000, guid: fb852a66a966cdf4dbdf52b24c8cde3d, type: 3}
+    dialogueText: He is correct, Shito. Your victory was an act of creative chaos.
+      To defeat him, you must restore the absolute balance!
+    voiceClip: {fileID: 0}
+    nextNodeID: node_shito_realization
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_shito_realization
+    nodeName: Shito's Realization
+    speakerName: Shito
+    speakerPortrait: {fileID: 21300000, guid: 2e1377dc566a5b04f8cb2881cd9c2c72, type: 3}
+    dialogueText: Balance... The Uomo Vitruviano! Art is science, Rac! The perfect
+      formula!
+    voiceClip: {fileID: 0}
+    nextNodeID: node_rac_final_threat
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_rac_final_threat
+    nodeName: Rac's Final Threat
+    speakerName: Rac
+    speakerPortrait: {fileID: 21300000, guid: b1caef08fb849e54caefe2cb70c87061, type: 3}
+    dialogueText: Enough! You have broken every one of my laws to get here. Now,
+      you will pay the price!
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 1
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []

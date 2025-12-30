@@ -1,0 +1,259 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b12566077bf2ad84d973dffdacf888cb, type: 3}
+  m_Name: Shito_Vitruvian_Introduction
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueTree
+  treeID: shito_vitruvian_intro
+  treeName: Shito and the Vitruvian Man
+  npcName: Vitruvian Man
+  nodes:
+  - nodeID: node_start
+    nodeName: Vitruvian Man Introduction
+    speakerName: Vitruvian Man
+    speakerPortrait: {fileID: 21300000, guid: 970dc8f8da37f054096eb0c7bcfc902b, type: 3}
+    dialogueText: "We were waiting for you, Shito. Leonardo has been kidnapped by
+      Rac, a dark entity who knows your name and wants to destroy our reality. You
+      are the hero who can change destiny. But first\u2026 you must prove to me that
+      you have the strength and courage to wield the Brush of the World."
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 0
+    nodeType: 1
+    questID: 
+    questEventType: 0
+    choices:
+    - choiceID: choice_humility
+      choiceText: Hero? I'm just an art student.
+      tooltipText: 
+      targetNodeID: node_humility_response
+      choiceColor: 0
+      conditions: []
+      events: []
+    - choiceID: choice_mechanics
+      choiceText: What are the rules of this world of ink?
+      tooltipText: 
+      targetNodeID: node_mechanics_response
+      choiceColor: 0
+      conditions: []
+      events: []
+    - choiceID: choice_enemy
+      choiceText: What does Rac mean? And what did he do to Leonardo?
+      tooltipText: 
+      targetNodeID: node_enemy_response
+      choiceColor: 0
+      conditions: []
+      events: []
+    - choiceID: choice_question_npc
+      choiceText: Why only me? Can't you, the guardian, free him?
+      tooltipText: 
+      targetNodeID: node_question_npc_response
+      choiceColor: 0
+      conditions: []
+      events: []
+    - choiceID: choice_who_are_you
+      choiceText: Who are you?
+      tooltipText: 
+      targetNodeID: node_who_are_you_response
+      choiceColor: 0
+      conditions: []
+      events: []
+    conditions: []
+    events: []
+  - nodeID: node_humility_response
+    nodeName: Response to Humility
+    speakerName: Vitruvian Man
+    speakerPortrait: {fileID: 21300000, guid: 970dc8f8da37f054096eb0c7bcfc902b, type: 3}
+    dialogueText: The hero is not chosen for what he is, but for what he can become.
+      You are Shito and your tools are now weapons. Your hand has the power to paint
+      reality. Do not waste it with false modesty. You saw your brush transform.
+      Do you feel it?
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 0
+    nodeType: 1
+    questID: 
+    questEventType: 0
+    choices:
+    - choiceID: choice_acceptance
+      choiceText: Yes, I feel the light. Teach me how to use it.
+      tooltipText: 
+      targetNodeID: node_combat_tutorial
+      choiceColor: 1
+      conditions: []
+      events: []
+    - choiceID: choice_denial
+      choiceText: It's not true. It's just a bad dream.
+      tooltipText: 
+      targetNodeID: node_denial_response
+      choiceColor: 2
+      conditions: []
+      events: []
+    - choiceID: choice_impatience
+      choiceText: I don't have time. Where is the exit from this drawing?
+      tooltipText: 
+      targetNodeID: node_impatience_response
+      choiceColor: 2
+      conditions: []
+      events: []
+    conditions: []
+    events: []
+  - nodeID: node_denial_response
+    nodeName: Response to Denial
+    speakerName: Vitruvian Man
+    speakerPortrait: {fileID: 21300000, guid: 970dc8f8da37f054096eb0c7bcfc902b, type: 3}
+    dialogueText: 'Denial is the first illusion to defeat. Observe: even your shadow
+      is an enemy in this world.'
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 1
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events:
+    - eventType: 5
+      eventKey: 
+      eventValue: Vitruvian_Man
+  - nodeID: node_impatience_response
+    nodeName: Response to Impatience
+    speakerName: Vitruvian Man
+    speakerPortrait: {fileID: 21300000, guid: 970dc8f8da37f054096eb0c7bcfc902b, type: 3}
+    dialogueText: You cannot escape, only wake up. You have been chosen. The only
+      'exit' is to defeat Rac and save Leonardo.
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 1
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events:
+    - eventType: 5
+      eventKey: 
+      eventValue: Vitruvian_Man
+  - nodeID: node_mechanics_response
+    nodeName: Response to Mechanics
+    speakerName: Vitruvian Man
+    speakerPortrait: {fileID: 21300000, guid: 970dc8f8da37f054096eb0c7bcfc902b, type: 3}
+    dialogueText: The supreme rule is empirical observation. Art is science. What
+      you believe is true manifests. What you disintegrate disappears. Your brush
+      is the key to this power. Now, grasp the balance of the Drawing.
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 1
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events:
+    - eventType: 5
+      eventKey: 
+      eventValue: Vitruvian_Man
+  - nodeID: node_enemy_response
+    nodeName: Response about Enemy
+    speakerName: Vitruvian Man
+    speakerPortrait: {fileID: 21300000, guid: 970dc8f8da37f054096eb0c7bcfc902b, type: 3}
+    dialogueText: Rac is the shadow that erases. He is the anti-creation. Leonardo
+      was captured in the world of Darkness. But I will not reveal everything to
+      you. Knowledge must be earned.
+    voiceClip: {fileID: 0}
+    nextNodeID: node_start
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_question_npc_response
+    nodeName: Response about NPC Role
+    speakerName: Vitruvian Man
+    speakerPortrait: {fileID: 21300000, guid: 970dc8f8da37f054096eb0c7bcfc902b, type: 3}
+    dialogueText: I am bound by the 'rules of the drawing'. I can maintain balance,
+      but I cannot alter the central story. You are the external element, the creative
+      chaos that can break the chains.
+    voiceClip: {fileID: 0}
+    nextNodeID: node_start
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_who_are_you_response
+    nodeName: Who Are You Response
+    speakerName: Vitruvian Man
+    speakerPortrait: {fileID: 21300000, guid: 970dc8f8da37f054096eb0c7bcfc902b, type: 3}
+    dialogueText: 'I am the Perfect Proportion. I was born from the theory of the
+      architect Vitruvius and was brought to life, to drawing, by the hand of Leonardo.
+      I am not a person, but a concept: the balance between geometry and nature,
+      the architecture upon which this world of paper and ink is based.'
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 0
+    nodeType: 1
+    questID: 
+    questEventType: 0
+    choices:
+    - choiceID: choice_simple_ack
+      choiceText: I see.
+      tooltipText: 
+      targetNodeID: node_start
+      choiceColor: 0
+      conditions: []
+      events: []
+    - choiceID: choice_persistent_doubt
+      choiceText: So, what is your real name?
+      tooltipText: 
+      targetNodeID: node_persistent_doubt_response
+      choiceColor: 0
+      conditions: []
+      events: []
+    conditions: []
+    events: []
+  - nodeID: node_persistent_doubt_response
+    nodeName: Response to Persistent Doubt
+    speakerName: Vitruvian Man
+    speakerPortrait: {fileID: 21300000, guid: 970dc8f8da37f054096eb0c7bcfc902b, type: 3}
+    dialogueText: My name is my purpose. I am the rule. Now, stop looking at the
+      scaffolding and start painting your own picture.
+    voiceClip: {fileID: 0}
+    nextNodeID: node_who_are_you_response
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_combat_tutorial
+    nodeName: Combat Tutorial Start
+    speakerName: Vitruvian Man
+    speakerPortrait: {fileID: 21300000, guid: 970dc8f8da37f054096eb0c7bcfc902b, type: 3}
+    dialogueText: Very well. The time has come to test yourself. Prepare for combat
+      training! Your brush will become your most powerful weapon.
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 1
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events:
+    - eventType: 5
+      eventKey: 
+      eventValue: Vitruvian_Man

@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce8c8f18370c2bf4c9a1fb983d07d70e, type: 3}
+  m_Name: Quick Bite
+  m_EditorClassIdentifier: Assembly-CSharp::AbilityData
+  Name: Quick Bite
+  Description: A vicious attack that can cause a lingering wound (Damage over Time).
+  Owner: 3
+  EnemyCharacter: 0
+  Type: 0
+  Effects:
+  - effectType: 0
+    EffectComponentStat:
+      AttributeType: 2
+      Value: 1
+      CalculateType: 1
+    moveAccuracy: 0
+    durationTurns: 1
+    numberOfTargets: 1
+    randomTarget: 0
+    spellVFX: {fileID: 11400000, guid: 08cdbe96ad714f75955f6c14bc8284c4, type: 2}
+  - effectType: 0
+    EffectComponentStat:
+      AttributeType: 0
+      Value: 0.05
+      CalculateType: 2
+    moveAccuracy: 0
+    durationTurns: 2
+    numberOfTargets: 1
+    randomTarget: 0
+    spellVFX: {fileID: 11400000, guid: fd04436652874e4c9c5e253d4fba4e0e, type: 2}

@@ -1,0 +1,154 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b12566077bf2ad84d973dffdacf888cb, type: 3}
+  m_Name: MonnaLisa_Encounter
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueTree
+  treeID: monna_lisa_encounter
+  treeName: Monna Lisa - Trial
+  npcName: Monna Lisa
+  nodes:
+  - nodeID: node_start
+    nodeName: Initial Meeting
+    speakerName: Shito
+    speakerPortrait: {fileID: 0}
+    dialogueText: Monna Lisa. The Musician sent us. We need to know where Leonardo
+      is.
+    voiceClip: {fileID: 0}
+    nextNodeID: node_monna_response
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_monna_response
+    nodeName: Monna's Welcome
+    speakerName: Monna Lisa
+    speakerPortrait: {fileID: 21300000, guid: e994129021d14af4a911176fd47da8ec, type: 3}
+    dialogueText: Oh, the disciple. Your brush is hungry for reality. You are not
+      a painting, but you have entered the oil.
+    voiceClip: {fileID: 0}
+    nextNodeID: node_lady_impatient
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_lady_impatient
+    nodeName: Lady Impatient
+    speakerName: Lady with Ermine
+    speakerPortrait: {fileID: 21300000, guid: fb852a66a966cdf4dbdf52b24c8cde3d, type: 3}
+    dialogueText: Don't evade him, Gioconda. Rac's chaos is distorting even this
+      rural world!
+    voiceClip: {fileID: 0}
+    nextNodeID: node_monna_explanation
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_monna_explanation
+    nodeName: Monna's Explanation
+    speakerName: Monna Lisa
+    speakerPortrait: {fileID: 21300000, guid: e994129021d14af4a911176fd47da8ec, type: 3}
+    dialogueText: You are impatient, Lady. The world is saved only when the heart
+      is ready. I can see the truth...
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 0
+    nodeType: 1
+    questID: 
+    questEventType: 0
+    choices:
+    - choiceID: choice_price
+      choiceText: What is the price of this vision? What must we do?
+      tooltipText: 
+      targetNodeID: node_ritual_requirements
+      choiceColor: 4
+      conditions: []
+      events: []
+    - choiceID: choice_sfumato
+      choiceText: Your smile... They say it reflects the 'moti dell'anima'. How does
+        Sfumato relate to this world?
+      tooltipText: 
+      targetNodeID: node_sfumato_explanation
+      choiceColor: 0
+      conditions: []
+      events: []
+    conditions: []
+    events: []
+  - nodeID: node_ritual_requirements
+    nodeName: Ritual Requirements
+    speakerName: Monna Lisa
+    speakerPortrait: {fileID: 21300000, guid: e994129021d14af4a911176fd47da8ec, type: 3}
+    dialogueText: The price is not gold, but clarity. You must seek the Fragments
+      of Purity...
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 0
+    nodeType: 1
+    questID: 
+    questEventType: 0
+    choices:
+    - choiceID: choice_accept_quest
+      choiceText: Ingredients. Alchemy. We will find them.
+      tooltipText: 
+      targetNodeID: node_quest_assigned
+      choiceColor: 1
+      conditions: []
+      events: []
+    - choiceID: choice_ask_more
+      choiceText: I want to ask you more
+      tooltipText: 
+      targetNodeID: node_monna_explanation
+      choiceColor: 0
+      conditions: []
+      events: []
+    conditions: []
+    events: []
+  - nodeID: node_quest_assigned
+    nodeName: Quest Assigned
+    speakerName: System
+    speakerPortrait: {fileID: 0}
+    dialogueText: 'New Mission: The Fragments of Purity'
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 1
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events:
+    - eventType: 3
+      eventKey: fragments_of_purity
+      eventValue: 
+  - nodeID: node_sfumato_explanation
+    nodeName: Sfumato Explanation
+    speakerName: Monna Lisa
+    speakerPortrait: {fileID: 21300000, guid: e994129021d14af4a911176fd47da8ec, type: 3}
+    dialogueText: You have observed correctly, Disciple. The smile is the bridge
+      between the inner world and the canvas...
+    voiceClip: {fileID: 0}
+    nextNodeID: node_monna_explanation
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []

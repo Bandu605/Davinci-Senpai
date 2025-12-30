@@ -1,0 +1,263 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b12566077bf2ad84d973dffdacf888cb, type: 3}
+  m_Name: Rac_Encounter_Dialogue
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueTree
+  treeID: rac_encounter
+  treeName: Rac - Deception and Escape
+  npcName: Rac
+  nodes:
+  - nodeID: node_start
+    nodeName: Rac's Arrival
+    speakerName: Rac
+    speakerPortrait: {fileID: 21300000, guid: b1caef08fb849e54caefe2cb70c87061, type: 3}
+    dialogueText: The little Shito finally arrives at the Ordeal. You followed the
+      path I laid out...
+    voiceClip: {fileID: 0}
+    nextNodeID: node_shito_response_1
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_shito_response_1
+    nodeName: Shito's Challenge
+    speakerName: Shito
+    speakerPortrait: {fileID: 21300000, guid: 2e1377dc566a5b04f8cb2881cd9c2c72, type: 3}
+    dialogueText: I am not your puppet, Rac! I've come for Leonardo! Where is he?
+    voiceClip: {fileID: 0}
+    nextNodeID: node_rac_reveal
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_rac_reveal
+    nodeName: Rac's Reveal
+    speakerName: Rac
+    speakerPortrait: {fileID: 21300000, guid: b1caef08fb849e54caefe2cb70c87061, type: 3}
+    dialogueText: 'The Master is exactly where I put him: at the heart of his greatest
+      failure...'
+    voiceClip: {fileID: 0}
+    nextNodeID: node_lady_defiance
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_lady_defiance
+    nodeName: Lady's Defiance
+    speakerName: Lady with Ermine
+    speakerPortrait: {fileID: 21300000, guid: fb852a66a966cdf4dbdf52b24c8cde3d, type: 3}
+    dialogueText: You feed on failure and despair, Rac. You are the shadow of the
+      machine...
+    voiceClip: {fileID: 0}
+    nextNodeID: node_rac_taunt
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_rac_taunt
+    nodeName: Rac's Taunt
+    speakerName: Rac
+    speakerPortrait: {fileID: 21300000, guid: b1caef08fb849e54caefe2cb70c87061, type: 3}
+    dialogueText: Will is a fragile pigment, Lady. I know your origin, Cecilia Gallerani...
+    voiceClip: {fileID: 0}
+    nextNodeID: node_rac_labyrinth
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_rac_labyrinth
+    nodeName: Rac Creates Labyrinth
+    speakerName: Rac
+    speakerPortrait: {fileID: 21300000, guid: b1caef08fb849e54caefe2cb70c87061, type: 3}
+    dialogueText: ENOUGH! Witness the truth of this world!
+    voiceClip: {fileID: 0}
+    nextNodeID: node_labyrinth_forming
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events:
+    - eventType: 10
+      eventKey: RacSlamsHand
+      eventValue: start_labyrinth_growth
+  - nodeID: node_labyrinth_forming
+    nodeName: Labyrinth Forming
+    speakerName: System
+    speakerPortrait: {fileID: 0}
+    dialogueText: '[Rac SLAMS a massive hand down. The ground trembles violently.
+      The ruined landscape shimmers and twists, transforming into a confusing, living
+      labyrinth that begins to RISE from the depths...]'
+    voiceClip: {fileID: 0}
+    nextNodeID: node_main_choices
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_main_choices
+    nodeName: Main Choices
+    speakerName: Rac
+    speakerPortrait: {fileID: 21300000, guid: b1caef08fb849e54caefe2cb70c87061, type: 3}
+    dialogueText: Welcome to my canvas, little artists. The real battle begins now!
+      The labyrinth grows with every breath you take...
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 0
+    nodeType: 1
+    questID: 
+    questEventType: 0
+    choices:
+    - choiceID: choice_fear
+      choiceText: What have you done to the world? It's changing!
+      tooltipText: 
+      targetNodeID: node_fear_response
+      choiceColor: 2
+      conditions: []
+      events: []
+    - choiceID: choice_motive
+      choiceText: You talk about art and failure. But your goal is just to destroy!
+        What do you want?
+      tooltipText: 
+      targetNodeID: node_motive_response
+      choiceColor: 0
+      conditions: []
+      events: []
+    - choiceID: choice_confront
+      choiceText: I will find my way through this maze and defeat you!
+      tooltipText: 
+      targetNodeID: node_confront_response
+      choiceColor: 1
+      conditions: []
+      events: []
+    conditions: []
+    events: []
+  - nodeID: node_fear_response
+    nodeName: Fear Response
+    speakerName: Rac
+    speakerPortrait: {fileID: 21300000, guid: b1caef08fb849e54caefe2cb70c87061, type: 3}
+    dialogueText: 'The truth is always in motion, Disciple. I have not changed the
+      world; I have simply revealed its true nature: Chaos. And Chaos feeds on fear...'
+    voiceClip: {fileID: 0}
+    nextNodeID: node_lady_guidance_fear
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_lady_guidance_fear
+    nodeName: Lady's Guidance (Fear)
+    speakerName: Lady with Ermine
+    speakerPortrait: {fileID: 21300000, guid: fb852a66a966cdf4dbdf52b24c8cde3d, type: 3}
+    dialogueText: Look past the ink, Shito! Use your brush to find the Proportion
+      that Rac cannot erase. The labyrinth grows, but so does your understanding!
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 1
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events:
+    - eventType: 10
+      eventKey: QuestUpdate
+      eventValue: labyrinth_escape:talk_to_rac:1
+    - eventType: 3
+      eventKey: navigate_living_labyrinth
+      eventValue: 
+  - nodeID: node_motive_response
+    nodeName: Motive Response
+    speakerName: Rac
+    speakerPortrait: {fileID: 21300000, guid: b1caef08fb849e54caefe2cb70c87061, type: 3}
+    dialogueText: Destruction is art, boy! It is the necessary stroke! Leonardo sought
+      the universal genius... but genius without destruction is sterile. I am the
+      shadow he needed to become complete!
+    voiceClip: {fileID: 0}
+    nextNodeID: node_shito_response_motive
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_shito_response_motive
+    nodeName: Shito's Retort
+    speakerName: Shito
+    speakerPortrait: {fileID: 21300000, guid: 2e1377dc566a5b04f8cb2881cd9c2c72, type: 3}
+    dialogueText: You're not a shadow, you're a parasite! Leonardo's art creates,
+      yours only consumes!
+    voiceClip: {fileID: 0}
+    nextNodeID: node_main_choices
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_confront_response
+    nodeName: Confrontation
+    speakerName: Rac
+    speakerPortrait: {fileID: 21300000, guid: b1caef08fb849e54caefe2cb70c87061, type: 3}
+    dialogueText: Bold words for someone lost in my labyrinth! The walls shift, the
+      paths change. Your courage will become despair...
+    voiceClip: {fileID: 0}
+    nextNodeID: node_shito_final
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_shito_final
+    nodeName: Shito's Final Words
+    speakerName: Shito
+    speakerPortrait: {fileID: 21300000, guid: 2e1377dc566a5b04f8cb2881cd9c2c72, type: 3}
+    dialogueText: Watch me, Rac. I'll paint my own way through your maze!
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 1
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events:
+    - eventType: 10
+      eventKey: QuestUpdate
+      eventValue: labyrinth_escape:talk_to_rac:1
+    - eventType: 3
+      eventKey: navigate_living_labyrinth
+      eventValue: 

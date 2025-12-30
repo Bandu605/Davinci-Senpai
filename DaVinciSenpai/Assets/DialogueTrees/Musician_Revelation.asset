@@ -1,0 +1,217 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b12566077bf2ad84d973dffdacf888cb, type: 3}
+  m_Name: Musician_Revelation
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueTree
+  treeID: musician_revelation
+  treeName: Musician - After Defeat
+  npcName: The Musician
+  nodes:
+  - nodeID: node_start
+    nodeName: After Defeat
+    speakerName: Shito
+    speakerPortrait: {fileID: 21300000, guid: 2e1377dc566a5b04f8cb2881cd9c2c72, type: 3}
+    dialogueText: It's over, Musician! Your corruption has been broken!
+    voiceClip: {fileID: 0}
+    nextNodeID: node_musician_awake
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_musician_awake
+    nodeName: Musician Awakens
+    speakerName: The Musician
+    speakerPortrait: {fileID: 21300000, guid: 2b8ca06190296f94086bbf42e4966885, type: 3}
+    dialogueText: The noise... finally the silence no longer tears me apart. The
+      four Towers sing in harmony again. Leonardo... what have I done?
+    voiceClip: {fileID: 0}
+    nextNodeID: node_lady_explanation
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_lady_explanation
+    nodeName: Lady's Explanation
+    speakerName: Lady with Ermine
+    speakerPortrait: {fileID: 21300000, guid: fb852a66a966cdf4dbdf52b24c8cde3d, type: 3}
+    dialogueText: It wasn't your fault, Musician. Rac exploited your sensitivity
+      to harmonies. Your music was too pure for this corrupted world.
+    voiceClip: {fileID: 0}
+    nextNodeID: node_musician_regret
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_musician_regret
+    nodeName: Musician's Regret
+    speakerName: The Musician
+    speakerPortrait: {fileID: 21300000, guid: 2b8ca06190296f94086bbf42e4966885, type: 3}
+    dialogueText: But I endangered everyone... Leonardo is still imprisoned because
+      of me. How can I make amends?
+    voiceClip: {fileID: 0}
+    nextNodeID: node_main_choices
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_main_choices
+    nodeName: Main Choices
+    speakerName: Shito
+    speakerPortrait: {fileID: 21300000, guid: 2e1377dc566a5b04f8cb2881cd9c2c72, type: 3}
+    dialogueText: Your torment is over. Now we need your help to save Leonardo.
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 0
+    nodeType: 1
+    questID: 
+    questEventType: 0
+    choices:
+    - choiceID: choice_accept_help
+      choiceText: Join us. Your music could be the key to defeating Rac.
+      tooltipText: 
+      targetNodeID: node_accept_help
+      choiceColor: 1
+      conditions: []
+      events: []
+    - choiceID: choice_ask_info
+      choiceText: What do you remember about Rac? Where is Leonardo?
+      tooltipText: 
+      targetNodeID: node_rac_revelation
+      choiceColor: 4
+      conditions: []
+      events: []
+    - choiceID: choice_refuse_help
+      choiceText: Stay here and guard the towers. Your weakness cost us too much.
+      tooltipText: 
+      targetNodeID: node_refuse_help
+      choiceColor: 2
+      conditions: []
+      events: []
+    conditions: []
+    events: []
+  - nodeID: node_accept_help
+    nodeName: Accept Help
+    speakerName: The Musician
+    speakerPortrait: {fileID: 21300000, guid: 2b8ca06190296f94086bbf42e4966885, type: 3}
+    dialogueText: Thank you for your mercy, Shito. My music will once again be a
+      tool of creation, not destruction. I will join you.
+    voiceClip: {fileID: 0}
+    nextNodeID: node_join_party
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_rac_revelation
+    nodeName: Rac Revelation
+    speakerName: The Musician
+    speakerPortrait: {fileID: 21300000, guid: 2b8ca06190296f94086bbf42e4966885, type: 3}
+    dialogueText: I remember a shadow singing a broken melody... Rac isn't just destruction.
+      He's searching for something in the rural world, something tied to the very
+      essence of creation.
+    voiceClip: {fileID: 0}
+    nextNodeID: node_lady_monnalisa
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_lady_monnalisa
+    nodeName: Lady Identifies
+    speakerName: Lady with Ermine
+    speakerPortrait: {fileID: 21300000, guid: fb852a66a966cdf4dbdf52b24c8cde3d, type: 3}
+    dialogueText: Monna Lisa... her wisdom could help us decipher this enigma. We
+      must reach her in the rural world.
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 0
+    nodeType: 1
+    questID: 
+    questEventType: 0
+    choices:
+    - choiceID: choice_join_after_info
+      choiceText: Come with us. We need your insight about Rac.
+      tooltipText: 
+      targetNodeID: node_join_party
+      choiceColor: 1
+      conditions: []
+      events: []
+    - choiceID: choice_stay_after_info
+      choiceText: Stay and protect the towers. We'll handle this alone.
+      tooltipText: 
+      targetNodeID: node_refuse_help
+      choiceColor: 0
+      conditions: []
+      events: []
+    conditions: []
+    events: []
+  - nodeID: node_refuse_help
+    nodeName: Refuse Help
+    speakerName: The Musician
+    speakerPortrait: {fileID: 21300000, guid: 2b8ca06190296f94086bbf42e4966885, type: 3}
+    dialogueText: I understand. I failed you all. I will guard the towers and ensure
+      no corruption returns. May your journey be harmonious.
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 1
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events:
+    - eventType: 9
+      eventKey: 
+      eventValue: MonnaLisaWorld
+    - eventType: 4
+      eventKey: harmonic_towers
+      eventValue: 
+  - nodeID: node_join_party
+    nodeName: Join Party
+    speakerName: The Musician
+    speakerPortrait: {fileID: 21300000, guid: 2b8ca06190296f94086bbf42e4966885, type: 3}
+    dialogueText: My music is with you. Together, we will restore harmony to this
+      world and free Leonardo!
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 1
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events:
+    - eventType: 5
+      eventKey: 
+      eventValue: Musician
+    - eventType: 9
+      eventKey: 
+      eventValue: MonnaLisaWorld
+    - eventType: 4
+      eventKey: harmonic_towers
+      eventValue: 

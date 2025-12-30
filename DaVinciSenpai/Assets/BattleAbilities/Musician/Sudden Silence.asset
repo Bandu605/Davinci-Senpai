@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce8c8f18370c2bf4c9a1fb983d07d70e, type: 3}
+  m_Name: Sudden Silence
+  m_EditorClassIdentifier: Assembly-CSharp::AbilityData
+  Name: Sudden Silence
+  Description: A perfectly timed note to interrupt an enemy's action.
+  Owner: 4
+  EnemyCharacter: 0
+  Type: 1
+  Effects:
+  - effectType: 10
+    EffectComponentStat:
+      AttributeType: 0
+      Value: 75
+      CalculateType: 2
+    moveAccuracy: 0
+    durationTurns: 1
+    numberOfTargets: 1
+    randomTarget: 0
+    spellVFX: {fileID: 11400000, guid: 5bfc8a86d078477a81b81efcc5e4008f, type: 2}

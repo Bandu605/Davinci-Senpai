@@ -1,0 +1,173 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b12566077bf2ad84d973dffdacf888cb, type: 3}
+  m_Name: LadyWithErmine_Emergency
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueTree
+  treeID: lady_ermine_encounter
+  treeName: Lady with Ermine - Emergency
+  npcName: Cecilia Gallerani
+  nodes:
+  - nodeID: node_start
+    nodeName: Emergency Alert
+    speakerName: Lady with Ermine
+    speakerPortrait: {fileID: 21300000, guid: fb852a66a966cdf4dbdf52b24c8cde3d, type: 3}
+    dialogueText: Shito! Thank heavens you're here! Leonardo has been kidnapped!
+      I don't know by whom or how, but the Musician has gone mad and destroyed the
+      Harmonic Towers!
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 0
+    nodeType: 1
+    questID: 
+    questEventType: 0
+    choices:
+    - choiceID: choice_details
+      choiceText: Kidnapped? What exactly happened?
+      tooltipText: 
+      targetNodeID: node_kidnap_details
+      choiceColor: 4
+      conditions: []
+      events:
+      - eventType: 10
+        eventKey: QuestUpdate
+        eventValue: harmonic_towers:talk_to_lady:1
+    - choiceID: choice_towers
+      choiceText: Harmonic Towers? What are they and why are they important?
+      tooltipText: 
+      targetNodeID: node_towers_explanation
+      choiceColor: 0
+      conditions: []
+      events:
+      - eventType: 10
+        eventKey: QuestUpdate
+        eventValue: harmonic_towers:talk_to_lady:1
+    - choiceID: choice_monsters
+      choiceText: Are there dangers? Monsters?
+      tooltipText: 
+      targetNodeID: node_monsters_warning
+      choiceColor: 2
+      conditions: []
+      events:
+      - eventType: 10
+        eventKey: QuestUpdate
+        eventValue: harmonic_towers:talk_to_lady:1
+    - choiceID: choice_about_her
+      choiceText: Who are you exactly?
+      tooltipText: 
+      targetNodeID: node_about_her
+      choiceColor: 0
+      conditions: []
+      events:
+      - eventType: 10
+        eventKey: QuestUpdate
+        eventValue: harmonic_towers:talk_to_lady:1
+    - choiceID: choice_accept_mission
+      choiceText: Okay, I understand. I'll go fix the towers.
+      tooltipText: 
+      targetNodeID: node_mission_accepted
+      choiceColor: 1
+      conditions: []
+      events:
+      - eventType: 10
+        eventKey: QuestUpdate
+        eventValue: harmonic_towers:talk_to_lady:1
+    conditions: []
+    events: []
+  - nodeID: node_kidnap_details
+    nodeName: Kidnap Details
+    speakerName: Lady with Ermine
+    speakerPortrait: {fileID: 21300000, guid: fb852a66a966cdf4dbdf52b24c8cde3d, type: 3}
+    dialogueText: It was during the last harmonic alignment. A dark energy enveloped
+      the studio. The Musician started screaming about 'imperfections' and 'dissonance',
+      then attacked Leonardo. The Master was dragged into the central tower before
+      it went silent. Now the Musician guards it, completely mad.
+    voiceClip: {fileID: 0}
+    nextNodeID: node_start
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_towers_explanation
+    nodeName: Towers Explanation
+    speakerName: Lady with Ermine
+    speakerPortrait: {fileID: 21300000, guid: fb852a66a966cdf4dbdf52b24c8cde3d, type: 3}
+    dialogueText: The four Harmonic Towers maintain balance in this world. They channel
+      creative energy and prevent reality from fading. With them broken, the world
+      is destabilizing. Colors are fading, perspectives are warping. You must restore
+      them to reach the central tower where Leonardo is held.
+    voiceClip: {fileID: 0}
+    nextNodeID: node_start
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_monsters_warning
+    nodeName: Monsters Warning
+    speakerName: Lady with Ermine
+    speakerPortrait: {fileID: 21300000, guid: fb852a66a966cdf4dbdf52b24c8cde3d, type: 3}
+    dialogueText: Yes, the imbalance has created dangerous creatures. Some will chase
+      you on sight - be ready to fight. Others are sleeping guardians - more powerful
+      but you can avoid them by crouching (C) and moving quietly. Press E to interact
+      with aggressive ones, but be careful!
+    voiceClip: {fileID: 0}
+    nextNodeID: node_start
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_about_her
+    nodeName: About Cecilia
+    speakerName: Lady with Ermine
+    speakerPortrait: {fileID: 21300000, guid: fb852a66a966cdf4dbdf52b24c8cde3d, type: 3}
+    dialogueText: I am Cecilia Gallerani. Leonardo painted me holding this ermine
+      - a symbol of purity and dignity. I maintain what little balance remains, but
+      without the towers, even my influence fades. The ermine helps me see through
+      illusions - a useful skill against the Musician's madness.
+    voiceClip: {fileID: 0}
+    nextNodeID: node_start
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_mission_accepted
+    nodeName: Mission Accepted
+    speakerName: Lady with Ermine
+    speakerPortrait: {fileID: 21300000, guid: fb852a66a966cdf4dbdf52b24c8cde3d, type: 3}
+    dialogueText: Thank you, Shito! I will join you on this journey. Together, we
+      can restore the towers and save Leonardo. Let us begin!
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 1
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events:
+    - eventType: 3
+      eventKey: harmonic_towers
+      eventValue: active
+    - eventType: 5
+      eventKey: 
+      eventValue: Lady_with_Ermine

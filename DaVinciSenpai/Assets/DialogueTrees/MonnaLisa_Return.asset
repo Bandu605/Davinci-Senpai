@@ -1,0 +1,240 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b12566077bf2ad84d973dffdacf888cb, type: 3}
+  m_Name: MonnaLisa_Return
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueTree
+  treeID: monna_lisa_return
+  treeName: Monna Lisa - After Quest
+  npcName: Monna Lisa
+  nodes:
+  - nodeID: node_start
+    nodeName: Return with Fragments
+    speakerName: Shito
+    speakerPortrait: {fileID: 21300000, guid: 2e1377dc566a5b04f8cb2881cd9c2c72, type: 3}
+    dialogueText: Monna Lisa, we brought the Fragments of Purity. The blend is complete.
+    voiceClip: {fileID: 0}
+    nextNodeID: node_monna_concentration
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_monna_concentration
+    nodeName: Monna's Concentration
+    speakerName: Monna Lisa
+    speakerPortrait: {fileID: 21300000, guid: e994129021d14af4a911176fd47da8ec, type: 3}
+    dialogueText: The Sfumato is ready. The truth is found not in looking at the
+      canvas, but in looking through it.
+    voiceClip: {fileID: 0}
+    nextNodeID: node_vision_tarot
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_vision_tarot
+    nodeName: Vision of Tarot
+    speakerName: System
+    speakerPortrait: {fileID: 0}
+    dialogueText: '[Action: Monna Lisa initiates the Vision of Alchemical Tarot...]'
+    voiceClip: {fileID: 0}
+    nextNodeID: node_lady_reaction
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_lady_reaction
+    nodeName: Lady's Reaction
+    speakerName: Lady with Ermine
+    speakerPortrait: {fileID: 21300000, guid: fb852a66a966cdf4dbdf52b24c8cde3d, type: 3}
+    dialogueText: The light... it's unbearable! What are you showing us, Gioconda?!
+    voiceClip: {fileID: 0}
+    nextNodeID: node_monna_revelation
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_monna_revelation
+    nodeName: Monna's Revelation
+    speakerName: Monna Lisa
+    speakerPortrait: {fileID: 21300000, guid: e994129021d14af4a911176fd47da8ec, type: 3}
+    dialogueText: The Ordeal of the Master. The battle he could not finish... That
+      is where Rac has chained him.
+    voiceClip: {fileID: 0}
+    nextNodeID: node_shito_request
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_shito_request
+    nodeName: Shito's Request
+    speakerName: Shito
+    speakerPortrait: {fileID: 21300000, guid: 2e1377dc566a5b04f8cb2881cd9c2c72, type: 3}
+    dialogueText: We will need you down there Monna Lisa
+    voiceClip: {fileID: 0}
+    nextNodeID: node_monna_refusal
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_monna_refusal
+    nodeName: Monna's Refusal
+    speakerName: Monna Lisa
+    speakerPortrait: {fileID: 21300000, guid: e994129021d14af4a911176fd47da8ec, type: 3}
+    dialogueText: I cannot I'm what make this world stable. If I leave this world
+      it will probably collapse.
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 0
+    nodeType: 1
+    questID: 
+    questEventType: 0
+    choices:
+    - choiceID: choice_accept_duty
+      choiceText: You are the anchor that holds this world together. We need your
+        clarity to stabilize the final act.
+      tooltipText: 
+      targetNodeID: node_accept_remain
+      choiceColor: 1
+      conditions: []
+      events: []
+    - choiceID: choice_demand_join
+      choiceText: This is the final battle, and you are the ultimate truth. You must
+        join us!
+      tooltipText: 
+      targetNodeID: node_demand_join
+      choiceColor: 4
+      conditions: []
+      events: []
+    conditions: []
+    events: []
+  - nodeID: node_accept_remain
+    nodeName: Accept Her Remain
+    speakerName: Monna Lisa
+    speakerPortrait: {fileID: 21300000, guid: e994129021d14af4a911176fd47da8ec, type: 3}
+    dialogueText: You understand the core of creation, Disciple. I am the balance;
+      I cannot enter the chaos...
+    voiceClip: {fileID: 0}
+    nextNodeID: node_cecilia_agreement
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_cecilia_agreement
+    nodeName: Cecilia Agreement
+    speakerName: Lady with Ermine
+    speakerPortrait: {fileID: 21300000, guid: fb852a66a966cdf4dbdf52b24c8cde3d, type: 3}
+    dialogueText: She is right, Shito. Her purpose is to prevent the total erasure.
+      We must be the tip of the brush...
+    voiceClip: {fileID: 0}
+    nextNodeID: node_monna_final_step
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_monna_final_step
+    nodeName: Monna Final Step
+    speakerName: Monna Lisa
+    speakerPortrait: {fileID: 21300000, guid: e994129021d14af4a911176fd47da8ec, type: 3}
+    dialogueText: 'The next step is the last step. The vision has opened the path:
+      look to the rupture.'
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 1
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events:
+    - eventType: 9
+      eventKey: 
+      eventValue: LabirinthWorld
+    - eventType: 4
+      eventKey: fragments_of_purity
+      eventValue: 
+  - nodeID: node_demand_join
+    nodeName: Demand Join
+    speakerName: Monna Lisa
+    speakerPortrait: {fileID: 21300000, guid: e994129021d14af4a911176fd47da8ec, type: 3}
+    dialogueText: Shito, you ask me to abandon the Proportion itself. To leave the
+      balance is to risk the collapse...
+    voiceClip: {fileID: 0}
+    nextNodeID: node_shito_determined
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_shito_determined
+    nodeName: Shito Determined
+    speakerName: Shito
+    speakerPortrait: {fileID: 21300000, guid: 2e1377dc566a5b04f8cb2881cd9c2c72, type: 3}
+    dialogueText: Let it fade. If Leonardo is freed, we can rebuild the world with
+      a perfect, finished stroke.
+    voiceClip: {fileID: 0}
+    nextNodeID: node_monna_acceptance
+    isEndNode: 0
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events: []
+  - nodeID: node_monna_acceptance
+    nodeName: Monna Acceptance
+    speakerName: Monna Lisa
+    speakerPortrait: {fileID: 21300000, guid: e994129021d14af4a911176fd47da8ec, type: 3}
+    dialogueText: Very well, Shito. The risk is great, but your will is the most
+      powerful pigment I have ever seen.
+    voiceClip: {fileID: 0}
+    nextNodeID: 
+    isEndNode: 1
+    nodeType: 0
+    questID: 
+    questEventType: 0
+    choices: []
+    conditions: []
+    events:
+    - eventType: 5
+      eventKey: 
+      eventValue: MonnaLisa
+    - eventType: 9
+      eventKey: 
+      eventValue: LabirinthWorld
+    - eventType: 4
+      eventKey: fragments_of_purity
+      eventValue: 

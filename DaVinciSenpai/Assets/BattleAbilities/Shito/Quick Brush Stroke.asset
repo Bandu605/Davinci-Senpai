@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce8c8f18370c2bf4c9a1fb983d07d70e, type: 3}
+  m_Name: Quick Brush Stroke
+  m_EditorClassIdentifier: Assembly-CSharp::AbilityData
+  Name: Quick Brush Stroke
+  Description: "Physical damage with high accuracy.\r"
+  Owner: 1
+  EnemyCharacter: 0
+  Type: 0
+  Effects:
+  - effectType: 0
+    EffectComponentStat:
+      AttributeType: 2
+      Value: 30
+      CalculateType: 0
+    moveAccuracy: 0
+    durationTurns: 1
+    numberOfTargets: 1
+    randomTarget: 0
+    spellVFX: {fileID: 11400000, guid: a99ea703193d4cae914616641fd628ab, type: 2}
+  - effectType: 4
+    EffectComponentStat:
+      AttributeType: 4
+      Value: 30
+      CalculateType: 0
+    moveAccuracy: 0
+    durationTurns: 1
+    numberOfTargets: 1
+    randomTarget: 0
+    spellVFX: {fileID: 11400000, guid: 43d271258e344a559137957759de2563, type: 2}
