@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <ui:VisualElement name="battle-root" class="battle-root">
+
+        <!-- TOP: Turn order -->
+        <ui:VisualElement name="turnorder-bar" class="turnorder-bar">
+            <ui:ScrollView name="turnorder-scroll"
+                           class="turnorder-scroll"
+                           horizontal-scroller-visibility="AlwaysVisible"
+                           vertical-scroller-visibility="Hidden">
+                <ui:VisualElement name="turnorder-container" class="turnorder-container" />
+            </ui:ScrollView>
+        </ui:VisualElement>
+
+        <!-- MIDDLE: Menus - AGGIUNTA: classe hideable-menu -->
+        <ui:VisualElement name="middle" class="middle hideable-menu">
+
+            <ui:VisualElement name="menu-panel" class="menu-panel">
+                <ui:Label name="menu-title" class="menu-title" text="ACTIONS" />
+
+                <ui:VisualElement name="category-buttons" class="category-buttons">
+                    <ui:Button name="btn-attack" class="cat-button" text="Attacks" />
+                    <ui:Button name="btn-defence" class="cat-button" text="Difenses" />
+                    <ui:Button name="btn-special" class="cat-button" text="Specials" />
+                    <ui:Button name="btn-items" class="cat-button" text="Food &amp; Potions" />
+                </ui:VisualElement>
+
+                <ui:VisualElement name="menu-footer" class="menu-footer">
+                    <ui:Button name="btn-fight" class="fight-button" text="FIGHT" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement name="list-panel" class="list-panel">
+                <ui:Label name="list-title" class="list-title" text="SELECT" />
+                <ui:ScrollView name="list-scroll" class="list-scroll">
+                    <ui:VisualElement name="list-container" class="list-container" />
+                </ui:ScrollView>
+
+                <ui:VisualElement name="details-panel" class="details-panel">
+                    <ui:Label name="details-title" class="details-title" text="Dettails" />
+                    <ui:Label name="details-body" class="details-body" text="Select a move..." />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+        </ui:VisualElement>
+
+        <!-- BOTTOM: Combat log - MODIFICATO: aumentata altezza da 140px a 280px -->
+        <ui:VisualElement name="log-panel" class="log-panel">
+            <ui:ScrollView name="log-scroll" class="log-scroll">
+                <ui:Label name="log-text" class="log-text" text="Battle started." />
+            </ui:ScrollView>
+
+            <ui:VisualElement name="log-footer" class="log-footer">
+                <ui:Button name="btn-continue" class="continue-button" text="Continue" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,391 @@
+/* ----------------- BASE STYLES ----------------- */
+.battle-root {
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    padding: 8px;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+/* Font settings per tutti gli elementi - MODIFICATO: aumento font size */
+.unity-label {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    -unity-font-style: normal;
+    font-size: 25px; /* NUOVO: aumento base */
+}
+
+.unity-button {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    -unity-font-style: normal;
+    font-size: 25px; /* NUOVO: aumento base */
+}
+
+/* ----------------- TURN ORDER BAR ----------------- */
+.turnorder-bar {
+    height: 150px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    background-color: rgba(64, 20, 0, 0.85); /* brown-transparent */
+    padding: 4px;
+}
+
+.turnorder-scroll {
+    height: 100%;
+    border-radius: 6px;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.turnorder-container {
+    flex-direction: row;
+    gap: 8px;
+    padding: 4px;
+}
+
+/* TURN SLOT - CARD STYLE */
+.turn-slot {
+    min-width: 130px;
+    max-width: 130px;
+    height: 130px;
+    border-radius: 8px;
+    border-width: 2px;
+    border-style: solid;
+    justify-content: center;
+    align-items: center;
+    padding: 4px;
+    flex-shrink: 0;
+}
+
+.turn-slot:hover {
+    border-width: 3px;
+}
+
+.turn-slot__portrait {
+    width: 50px;
+    height: 50px;
+    border-radius: 6px;
+    margin-bottom: 2px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-width: 1px;
+    border-color: rgba(255, 255, 255, 0.2);
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+.turn-slot__name {
+    font-size: 15px; /* MODIFICATO: da 10px a 12px */
+    font-weight: bold;
+    -unity-text-align: middle-center;
+    color: rgba(255, 232, 196, 1); /* yellow-300 */
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+    width: 100%;
+    margin-top: 2px;
+}
+
+.turn-slot__hp {
+    -unity-text-align: middle-center;
+    font-size: 15px; /* MODIFICATO: da 11px a 13px */
+    font-weight: bold;
+    color: rgba(144, 238, 144, 1); /* accent-success */
+    margin-top: 2px;
+}
+
+/* SLOT STATES */
+.turn-slot--enemy {
+    background-color: rgba(96, 30, 0, 1); /* brown-700 */
+    border-color: rgba(230, 122, 0, 1); /* orange-600 */
+}
+
+.turn-slot--hero-pending {
+    background-color: rgba(128, 40, 0, 1); /* brown-600 */
+    border-color: rgba(255, 211, 136, 1); /* yellow-400 */
+}
+
+.turn-slot--hero-active {
+    background-color: rgba(160, 50, 0, 1); /* brown-500 */
+    border-color: rgba(255, 140, 0, 1); /* orange-500 */
+}
+
+.turn-slot--hero-chosen {
+    background-color: rgba(128, 40, 0, 1); /* brown-600 */
+    border-color: rgba(144, 238, 144, 1); /* accent-success */
+}
+
+.turn-slot--targetable {
+    border-color: rgba(255, 211, 136, 1); /* yellow-400 */
+    background-color: rgba(255, 211, 136, 0.15);
+}
+
+.turn-slot--targetselected {
+    border-color: rgba(255, 140, 0, 1); /* orange-500 */
+    background-color: rgba(255, 140, 0, 0.3); /* orange-transparent */
+}
+
+/* ----------------- MIDDLE SECTION ----------------- */
+.middle {
+    flex-direction: row;
+    flex-grow: 1;
+    gap: 8px;
+    margin-bottom: 8px;
+    min-height: 300px;
+    
+    /* NUOVO: Transizione per opacità */
+    transition: opacity 0.3s ease;
+    
+    /* IMPORTANTE: Mantieni sempre il display */
+    display: flex !important;
+    
+}
+
+/* AGGIUNGI questa classe per quando è nascosta */
+.middle--hidden {
+    opacity: 0;
+    pointer-events: none; /* Disabilita click */
+}
+
+.middle--visible {
+    opacity: 1.0;
+    pointer-events: all; /* Abilita click */
+}
+
+/* LEFT MENU PANEL */
+.menu-panel {
+    width: 240px;
+    background-color: rgba(64, 20, 0, 0.85); /* brown-transparent */
+    border-radius: 10px;
+    padding: 8px;
+    gap: 8px;
+    border-width: 2px;
+    border-color: rgba(96, 30, 0, 1); /* brown-700 */
+}
+
+.menu-title {
+    font-size: 25px;
+    font-weight: bold;
+    color: rgba(255, 211, 136, 1); /* yellow-400 */
+    -unity-text-align: middle-center;
+    padding: 4px;
+    background-color: rgba(64, 20, 0, 1); /* brown-800 */
+    border-radius: 6px;
+    margin-bottom: 4px;
+}
+
+.category-buttons {
+    flex-direction: column;
+    gap: 6px;
+    flex-grow: 1;
+}
+
+.cat-button {
+    height: 42px; /* MODIFICATO: da 38px a 42px */
+    border-radius: 8px;
+    border-width: 1px;
+    border-color: rgba(96, 30, 0, 1); /* brown-700 */
+    background-color: rgba(64, 20, 0, 1); /* brown-800 */
+    color: rgba(255, 232, 196, 1); /* yellow-300 */
+    font-size: 25px; /* MODIFICATO: da 13px a 15px */
+    font-weight: bold;
+}
+
+.cat-button:hover {
+    background-color: rgba(128, 40, 0, 1); /* brown-600 */
+    border-color: rgba(255, 211, 136, 1); /* yellow-400 */
+}
+
+.cat-button--active {
+    background-color: rgba(255, 140, 0, 0.3); /* orange-transparent */
+    border-color: rgba(255, 140, 0, 1); /* orange-500 */
+    color: rgba(255, 232, 196, 1); /* yellow-300 */
+}
+
+.menu-footer {
+    flex-direction: column;
+    justify-content: flex-end;
+    margin-top: auto;
+}
+
+.fight-button {
+    height: 48px; /* MODIFICATO: da 44px a 48px */
+    border-radius: 10px;
+    background-color: rgba(255, 107, 107, 1); /* accent-error */
+    color: white;
+    font-size: 25px; /* MODIFICATO: da 14px a 16px */
+    font-weight: bold;
+    border-width: 0px;
+    margin-top: 8px;
+}
+
+.fight-button:hover {
+    background-color: rgba(255, 107, 107, 0.9);
+}
+
+.fight-button:disabled {
+    opacity: 0.4;
+    background-color: rgba(96, 30, 0, 1); /* brown-700 */
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* RIGHT LIST PANEL */
+.list-panel {
+    flex-grow: 1;
+    background-color: rgba(64, 20, 0, 0.6); /* brown-semi-transparent */
+    border-radius: 10px;
+    padding: 8px;
+    gap: 8px;
+    border-width: 2px;
+    border-color: rgba(128, 40, 0, 1); /* brown-600 */
+}
+
+.list-title {
+    font-size: 25px;
+    font-weight: bold;
+    color: rgba(255, 211, 136, 1); /* yellow-400 */
+    -unity-text-align: middle-center;
+    padding: 4px;
+    background-color: rgba(64, 20, 0, 1); /* brown-800 */
+    border-radius: 6px;
+}
+
+.list-scroll {
+    flex-grow: 1;
+    border-radius: 8px;
+    background-color: rgba(0, 0, 0, 0.2);
+    padding: 4px;
+}
+
+.list-container {
+    flex-direction: column;
+    gap: 6px;
+}
+
+.list-row {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px;
+    border-radius: 8px;
+    background-color: rgba(64, 20, 0, 1); /* brown-800 */
+    border-width: 1px;
+    border-color: rgba(96, 30, 0, 1); /* brown-700 */
+    min-height: 50px;
+}
+
+.list-row:hover {
+    background-color: rgba(128, 40, 0, 1); /* brown-600 */
+    border-color: rgba(255, 211, 136, 1); /* yellow-400 */
+}
+
+.list-row__name {
+    font-size: 25px; /* MODIFICATO: da 13px a 15px */
+    font-weight: bold;
+    color: rgba(255, 232, 196, 1); /* yellow-300 */
+    flex-grow: 1;
+}
+
+.list-row__sub {
+    font-size: 20px; /* MODIFICATO: da 11px a 13px */
+    color: rgba(255, 232, 196, 0.8); /* yellow-300 con opacità */
+    margin-top: 2px;
+    flex-grow: 1;
+}
+
+.details-panel {
+    padding: 8px;
+    border-radius: 8px;
+    background-color: rgba(64, 20, 0, 1); /* brown-800 */
+    border-width: 1px;
+    border-color: rgba(96, 30, 0, 1); /* brown-700 */
+    min-height: 80px;
+}
+
+.details-title {
+    font-size: 25px;
+    font-weight: bold;
+    color: rgba(255, 211, 136, 1); /* yellow-400 */
+    margin-bottom: 4px;
+}
+
+.details-body {
+    font-size: 20px; /* MODIFICATO: da 12px a 14px */
+    color: rgba(255, 232, 196, 0.9); /* yellow-300 con opacità */
+    white-space: normal;
+    line-height: 1.3; /* NUOVO: migliora leggibilità */
+}
+
+/* ----------------- BOTTOM LOG PANEL ----------------- */
+.log-panel {
+    height: 280px; /* MODIFICATO: da 140px a 280px (il doppio) */
+    border-radius: 10px;
+    background-color: rgba(64, 20, 0, 0.85); /* brown-transparent */
+    padding: 8px;
+    gap: 6px;
+    border-width: 2px;
+    border-color: rgba(128, 40, 0, 1); /* brown-600 */
+}
+
+.log-scroll {
+    flex-grow: 1;
+    border-radius: 6px;
+    background-color: rgba(0, 0, 0, 0.3);
+    padding: 6px;
+}
+
+.log-text {
+    white-space: normal;
+    font-size: 25px; /* MODIFICATO: da 12px a 14px */
+    color: rgba(255, 232, 196, 1); /* yellow-300 */
+    line-height: 1.4; /* NUOVO: migliora leggibilità */
+}
+
+.log-footer {
+    flex-direction: row;
+    justify-content: flex-end;
+}
+
+.continue-button {
+    height: 36px;
+    width: 120px;
+    border-radius: 8px;
+    background-color: rgba(128, 40, 0, 1); /* brown-600 */
+    color: rgba(255, 232, 196, 1); /* yellow-300 */
+    border-width: 1px;
+    border-color: rgba(96, 30, 0, 1); /* brown-700 */
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.continue-button:hover {
+    background-color: rgba(160, 50, 0, 1); /* brown-500 */
+    border-color: rgba(255, 211, 136, 1); /* yellow-400 */
+}
+
+/* ----------------- UTILITY CLASSES ----------------- */
+.text-success {
+    color: rgba(144, 238, 144, 1); /* accent-success */
+}
+
+.text-warning {
+    color: rgba(255, 215, 0, 1); /* accent-warning */
+}
+
+.text-error {
+    color: rgba(255, 107, 107, 1); /* accent-error */
+}
+
+.text-highlight {
+    color: rgba(255, 211, 136, 1); /* yellow-400 */
+    font-weight: bold;
+}
+
+/* Scrollbar styling - Nomi corretti per Unity */
+ScrollView > .unity-scroll-view__vertical-scroller,
+ScrollView > .unity-scroll-view__horizontal-scroller {
+    background-color: rgba(64, 20, 0, 1); /* brown-800 */
+}
+
+ScrollView > .unity-scroll-view__vertical-scroller-slider,
+ScrollView > .unity-scroll-view__horizontal-scroller-slider {
+    background-color: rgba(255, 140, 0, 1); /* orange-500 */
+}

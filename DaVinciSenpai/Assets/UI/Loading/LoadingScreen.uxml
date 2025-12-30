@@ -1,0 +1,20 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement name="LoadingRoot" class="loading-root" style="flex-grow: 1;">
+        <Style src="LoadingScreen.uss" />
+
+        <!-- Sfondo immagine, gestito via script -->
+        <ui:VisualElement name="LoadingBackground" class="loading-background" />
+
+        <!-- Contenuto centrale (titolo + tip) -->
+        <ui:VisualElement name="LoadingContent" class="loading-content">
+            <ui:Label name="LoadingTitle" class="loading-title" text="Loading..." />
+            <ui:Label name="LoadingTip" class="loading-tip" text="Suggerimento: usa WASD per muoverti." />
+        </ui:VisualElement>
+
+        <!-- Barra di caricamento in basso -->
+        <ui:VisualElement name="LoadingBottomBar" class="loading-bottom-bar">
+            <ui:ProgressBar name="LoadingProgress" class="loading-progress" high-value="1" />
+            <ui:Label name="LoadingSubtitle" class="loading-subtitle" text="Preparazione sistemi..." />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

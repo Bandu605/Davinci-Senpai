@@ -1,0 +1,202 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<UXML xmlns="UnityEngine.UIElements" xmlns:ue="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Inventory/Documents/InventoryWindow.uss?fileID=7433441132597879392&amp;guid=7cbe1e3b7a6a86945bdea58d03c2bac5&amp;type=3#InventoryWindow" />
+    
+    <VisualElement name="inventory-root" class="inventory-root">
+        <!-- Header -->
+        <VisualElement name="inventory-header" class="inventory-header">
+            <Label name="title-label" text="INVENTORY" class="inventory-title" />
+        </VisualElement>
+
+        <!-- Main Content -->
+        <VisualElement name="inventory-content" class="inventory-content">
+            <!-- Left Panel -->
+            <VisualElement name="left-panel" class="left-panel">
+                <!-- Tab Navigation -->
+                <VisualElement name="tab-buttons" class="tab-buttons-container">
+                    <Button name="weapons-tab" text="Weapons" class="tab-button active" />
+                    <Button name="armor-tab" text="Armor" class="tab-button" />
+                    <Button name="potions-tab" text="Potions" class="tab-button" />
+                    <Button name="misc-tab" text="Misc" class="tab-button" />
+                    <Button name="collectibles-tab" text="Collectibles" class="tab-button" />
+                    <Button name="party-tab" text="Party" class="tab-button" />
+                </VisualElement>
+
+                <!-- Items List Container -->
+                <VisualElement name="items-container" class="items-container">
+                    <ListView name="items-list" selection-type="Single" show-border="true" 
+                             show-alternating-row-backgrounds="AlternatingRow" class="items-list" 
+                             focusable="true" tabindex="0" />
+                </VisualElement>
+
+                <!-- Party List Container -->
+                <VisualElement name="party-container" class="party-container">
+                    <ListView name="party-list" selection-type="Single" show-border="true" 
+                             show-alternating-row-backgrounds="AlternatingRow" class="party-list" 
+                             focusable="true" tabindex="0" />
+                </VisualElement>
+            </VisualElement>
+
+            <!-- Right Panel - Item Details & Equipment -->
+            <VisualElement name="right-panel" class="right-panel">
+                <!-- Item Details (per tutti i tab tranne Party) -->
+                <VisualElement name="item-info" class="info-panel">
+                    <Label text="ITEM DETAILS" class="section-title" />
+                    
+                    <!-- AGGIUNTA: ScrollView per contenuto scorrevole -->
+                    <ScrollView name="item-info-scrollview" class="item-info-scrollview" vertical-scroller-visibility="Auto">
+                        <VisualElement class="info-content">
+                            <!-- Item Header -->
+                            <VisualElement class="item-header">
+                                <VisualElement name="item-icon" class="item-icon" />
+                                <VisualElement class="item-title-section">
+                                    <Label name="item-name" text="Select an Item" class="item-name" />
+                                    <Label name="item-rarity" text="Common" class="item-rarity" />
+                                </VisualElement>
+                            </VisualElement>
+
+                            <!-- Basic Information -->
+                            <VisualElement class="info-section">
+                                <Label text="Basic Information" class="subsection-title" />
+                                <VisualElement class="info-grid">
+                                    <VisualElement class="info-row">
+                                        <Label text="Category:" class="info-label" />
+                                        <Label name="item-category" text="-" class="info-value" />
+                                    </VisualElement>
+                                    <VisualElement class="info-row">
+                                        <Label text="Type:" class="info-label" />
+                                        <Label name="item-type" text="-" class="info-value" />
+                                    </VisualElement>
+                                </VisualElement>
+                            </VisualElement>
+
+                            <!-- Description -->
+                            <VisualElement class="info-section">
+                                <Label text="Description" class="subsection-title" />
+                                <Label name="item-description" text="No description available" class="description-text" />
+                            </VisualElement>
+
+                            <!-- 🔥 CORREZIONE: Aggiunto name="stats-section" -->
+                            <VisualElement name="stats-section" class="info-section stats-section">
+                                <Label text="STATISTICS" class="subsection-title" />
+                                <VisualElement class="stats-grid">
+                                    <VisualElement class="stat-row">
+                                        <Label text="HP:" class="stat-label" />
+                                        <Label name="hp-stat" text="0" class="stat-value" />
+                                    </VisualElement>
+                                    <VisualElement class="stat-row">
+                                        <Label text="Agility:" class="stat-label" />
+                                        <Label name="agility-stat" text="0" class="stat-value" />
+                                    </VisualElement>
+                                    <VisualElement class="stat-row">
+                                        <Label text="Strength:" class="stat-label" />
+                                        <Label name="strength-stat" text="0" class="stat-value" />
+                                    </VisualElement>
+                                    <VisualElement class="stat-row">
+                                        <Label text="Magic:" class="stat-label" />
+                                        <Label name="magicpower-stat" text="0" class="stat-value" />
+                                    </VisualElement>
+                                    <VisualElement class="stat-row">
+                                        <Label text="Accuracy:" class="stat-label" />
+                                        <Label name="accuracy-stat" text="0" class="stat-value" />
+                                    </VisualElement>
+                                </VisualElement>
+                            </VisualElement>
+
+                            <!-- Action Buttons -->
+                            <VisualElement class="action-buttons">
+                                <Button name="equip-button" text="Equip" class="action-button primary" style="display: none;" />
+                                <Button name="use-button" text="Use" class="action-button primary" style="display: none;" />
+                            </VisualElement>
+                        </VisualElement>
+                    </ScrollView>
+                </VisualElement>
+
+                <!-- Character Info & Equipment (solo per Party Tab) -->
+                <VisualElement name="character-info" class="info-panel" style="display: none;">
+                    <Label text="CHARACTER DETAILS" class="section-title" />
+                    
+                    <!-- AGGIUNTA: ScrollView anche per character info -->
+                    <ScrollView name="character-info-scrollview" class="character-info-scrollview" vertical-scroller-visibility="Auto">
+                        <VisualElement class="info-content">
+                            <!-- Character Header -->
+                            <VisualElement class="char-basic-info">
+                                <Label name="char-name" text="-" class="char-name" />
+                                <Label name="char-level" text="Level 1" class="char-level" />
+    
+                                <!-- ⭐ NUOVO: XP del personaggio -->
+                                <Label name="char-xp" text="XP 0 / 100" class="char-xp" />
+                            </VisualElement>
+
+                            <!-- Current Equipment -->
+                            <VisualElement name="weapon-slot" class="equipment-slot">
+                                <VisualElement name="slot-icon" class="slot-icon"/>
+                                <Label name="slot-item-name" class="slot-item-name" text="Empty"/>
+                                <Button name="unequip-button" class="unequip-button" text="X" style="display: none;"/>
+                            </VisualElement>
+
+                            <VisualElement name="armor-slot" class="equipment-slot">
+                                <VisualElement name="slot-icon" class="slot-icon"/>
+                                <Label name="slot-item-name" class="slot-item-name" text="Empty"/>
+                                <Button name="unequip-button" class="unequip-button" text="X" style="display: none;"/>
+                            </VisualElement>
+
+                            <VisualElement name="shield-slot" class="equipment-slot">
+                                <VisualElement name="slot-icon" class="slot-icon"/>
+                                <Label name="slot-item-name" class="slot-item-name" text="Empty"/>
+                                <Button name="unequip-button" class="unequip-button" text="X" style="display: none;"/>
+                            </VisualElement>
+                            
+                            <!-- 🔥 CORREZIONE CRITICA: Aggiunto name="char-stats-section" per distinguerlo -->
+                            <VisualElement name="char-stats-section" class="info-section stats-section">
+                                <Label text="STATISTICS" class="subsection-title" />
+                                <VisualElement class="stats-grid">
+                                    <VisualElement class="stat-row">
+                                        <Label text="HP:" class="stat-label" />
+                                        <Label name="char-hp" text="0" class="stat-value" />
+                                    </VisualElement>
+                                    <VisualElement class="stat-row">
+                                        <Label text="Agility:" class="stat-label" />
+                                        <Label name="char-agility" text="0" class="stat-value" />
+                                    </VisualElement>
+                                    <VisualElement class="stat-row">
+                                        <Label text="Strength:" class="stat-label" />
+                                        <Label name="char-strength" text="0" class="stat-value" />
+                                    </VisualElement>
+                                    <VisualElement class="stat-row">
+                                        <Label text="Magic:" class="stat-label" />
+                                        <Label name="char-magic" text="0" class="stat-value" />
+                                    </VisualElement>
+                                    <VisualElement class="stat-row">
+                                        <Label text="Accuracy:" class="stat-label" />
+                                        <Label name="char-accuracy" text="0" class="stat-value" />
+                                    </VisualElement>
+                                </VisualElement>
+                            </VisualElement>
+                        </VisualElement>
+                    </ScrollView>
+                </VisualElement>
+            </VisualElement>
+        </VisualElement>
+
+        <!-- Footer -->
+        <VisualElement name="inventory-footer" class="inventory-footer">
+            <Label name="footer-text" text="Items: 0 | Press 'I' to close" class="footer-text" />
+        </VisualElement>
+    </VisualElement>
+
+    <!-- Dialog per equipaggiamento -->
+    <VisualElement name="equipment-dialog" class="equipment-dialog" style="display: none;">
+        <VisualElement class="dialog-content">
+            <Label name="dialog-title" class="dialog-title" text="Equipaggiamento Oggetto"/>
+            <Label name="dialog-message" class="dialog-message" text="A chi vuoi equipaggiare questo oggetto?"/>
+            <VisualElement name="character-selection" class="character-selection">
+                <!-- I pulsanti dei personaggi verranno aggiunti dinamicamente -->
+            </VisualElement>
+            <VisualElement class="dialog-buttons">
+                <Button name="confirm-equip-button" class="confirm-button" text="Equipaggia"/>
+                <Button name="cancel-equip-button" class="cancel-button" text="Annulla"/>
+            </VisualElement>
+        </VisualElement>
+    </VisualElement>
+</UXML>

@@ -1,0 +1,320 @@
+/* ====================================================
+   LOADING SCREEN STYLES - Fantasy Theme
+   ==================================================== */
+
+/* Root container - copre tutto lo schermo */
+.loading-root {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(32, 10, 0, 0.95); /* Sfondo scuro con tema fantasy */
+}
+
+/* Sfondo immagine con overlay scuro */
+.loading-background {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    background-size: cover;
+    background-position: center;
+    -unity-background-scale-mode: scale-and-crop;
+    opacity: 0.4; /* Più scuro per far risaltare il testo */
+}
+
+/* Contenuto centrale con stile dell'inventario */
+.loading-content {
+    position: relative;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 20px;
+    padding: 40px 50px;
+    border-radius: 12px;
+    background-color: rgba(64, 20, 0, 0.85);
+    border: 3px solid #802800;
+    min-width: 500px;
+    min-height: 200px;
+    box-shadow: 0 0 30px rgba(128, 40, 0, 0.5);
+}
+
+/* Titolo principale */
+.loading-title {
+    -unity-text-align: middle-center;
+    font-size: 32px;
+    font-weight: bold;
+    -unity-font-style: bold;
+    color: #FFD388;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    letter-spacing: 1px;
+}
+
+/* Testo del suggerimento */
+.loading-tip {
+    -unity-text-align: middle-center;
+    font-size: 16px;
+    color: #FFE8C4;
+    opacity: 0.9;
+    font-style: italic;
+    max-width: 400px;
+    text-align: center;
+    line-height: 1.4;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* Barra in basso */
+.loading-bottom-bar {
+    position: absolute;
+    left: 80px;
+    right: 80px;
+    bottom: 60px;
+    flex-direction: column;
+    row-gap: 15px;
+    justify-content: flex-end;
+    align-items: stretch;
+    background-color: rgba(64, 20, 0, 0.7);
+    border: 2px solid #802800;
+    border-radius: 10px;
+    padding: 20px 25px;
+    box-shadow: 0 0 20px rgba(128, 40, 0, 0.3);
+}
+
+/* Sottotitolo sotto la barra */
+.loading-subtitle {
+    -unity-text-align: middle-center;
+    font-size: 15px;
+    color: #FFD388;
+    font-weight: bold;
+    -unity-font-style: bold;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+    margin-top: 5px;
+}
+
+/* ====================================================
+   BARRA DI CARICAMENTO COMPLETAMENTE PERSONALIZZATA
+   ==================================================== */
+
+/* Contenitore principale della barra */
+.loading-progress {
+    height: 40px; /* Altezza aumentata */
+    margin: 0;
+    background-color: transparent; /* Rimuove lo sfondo bianco di default */
+}
+
+/* Nascondi completamente la barra di default di Unity */
+.loading-progress > .unity-progress-bar__background,
+.loading-progress > .unity-progress-bar__progress {
+    display: none; /* Nascondi gli elementi di default */
+}
+
+/* BARRA PERSONALIZZATA - Contenitore esterno */
+.loading-progress::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    
+    /* Contenitore della barra */
+    background-color: #401400; /* Colore base scuro */
+    border-radius: 20px; /* Angoli arrotondati */
+    border: 3px solid #802800; /* Bordo arancione scuro */
+    box-shadow: 
+        inset 0 3px 8px rgba(0, 0, 0, 0.6), /* Ombra interna */
+        0 2px 5px rgba(0, 0, 0, 0.4); /* Ombra esterna */
+}
+
+/* BARRA PERSONALIZZATA - Fill animato */
+.loading-progress::after {
+    content: '';
+    position: absolute;
+    top: 4px; /* Margine interno */
+    left: 4px; /* Margine interno */
+    bottom: 4px; /* Margine interno */
+    
+    /* Dimensione iniziale - sarà modificata via script */
+    width: 0%;
+    
+    /* Gradiente arancione fantasy */
+    background: linear-gradient(90deg, 
+        #8C3500 0%,
+        #B35400 20%,
+        #FF8C00 40%,
+        #FFA940 60%,
+        #FF8C00 80%,
+        #B35400 100%);
+    
+    border-radius: 16px; /* Arrotondamento interno */
+    transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1); /* Animazione fluida */
+    
+    /* Pattern metallico */
+    background-image: 
+        linear-gradient(90deg, 
+            transparent 0%, 
+            rgba(255, 255, 255, 0.1) 2%, 
+            transparent 4%,
+            rgba(255, 255, 255, 0.05) 5%,
+            transparent 7%,
+            rgba(255, 255, 255, 0.1) 9%,
+            transparent 11%),
+        linear-gradient(90deg, 
+            rgba(255, 200, 100, 0.2) 0%,
+            rgba(255, 180, 70, 0.3) 50%,
+            rgba(255, 200, 100, 0.2) 100%);
+    
+    /* Ombra interna ed esterna */
+    box-shadow: 
+        inset 0 0 15px rgba(255, 140, 0, 0.6), /* Glow interno */
+        inset 0 1px 0 rgba(255, 255, 255, 0.4), /* Bordo superiore luminoso */
+        inset 0 -1px 0 rgba(0, 0, 0, 0.4), /* Bordo inferiore scuro */
+        0 0 20px rgba(255, 140, 0, 0.5); /* Glow esterno */
+}
+
+/* Effetto scintillio */
+@keyframes shimmer {
+    0% {
+        background-position: -200px 0;
+    }
+    100% {
+        background-position: 200px 0;
+    }
+}
+
+.loading-progress::after {
+    background-size: 200px 100%;
+    animation: shimmer 2s infinite linear;
+}
+
+/* Effetto particelle di luce */
+.loading-progress > .unity-progress-bar__text {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    -unity-text-align: middle-center;
+    font-size: 16px;
+    font-weight: bold;
+    -unity-font-style: bold;
+    color: #FFD388; /* Testo dorato */
+    text-shadow: 
+        1px 1px 2px rgba(0, 0, 0, 0.8),
+        0 0 10px rgba(255, 211, 136, 0.5);
+    z-index: 1; /* Sopra la barra */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    letter-spacing: 1px;
+}
+
+/* Effetto speciale per la barra completa */
+.loading-progress.complete::after {
+    background: linear-gradient(90deg, 
+        #007A5E 0%,
+        #00B36B 25%,
+        #00E68A 50%,
+        #66FFC2 75%,
+        #00B36B 100%);
+    
+    box-shadow: 
+        inset 0 0 20px rgba(0, 230, 138, 0.8),
+        inset 0 1px 0 rgba(255, 255, 255, 0.6),
+        0 0 30px rgba(0, 230, 138, 0.7);
+    
+    animation: completePulse 1s infinite alternate;
+}
+
+@keyframes completePulse {
+    0% {
+        box-shadow: 
+            inset 0 0 15px rgba(0, 230, 138, 0.7),
+            inset 0 1px 0 rgba(255, 255, 255, 0.5),
+            0 0 25px rgba(0, 230, 138, 0.6);
+    }
+    100% {
+        box-shadow: 
+            inset 0 0 25px rgba(0, 230, 138, 1),
+            inset 0 1px 0 rgba(255, 255, 255, 0.8),
+            0 0 40px rgba(0, 230, 138, 0.9);
+    }
+}
+
+/* ====================================================
+   SCRIPT PER CONTROLLARE LA BARRA
+   ==================================================== */
+
+/*
+In Unity, per controllare la barra personalizzata:
+
+1. Ottieni il riferimento alla ProgressBar:
+   ProgressBar loadingBar = root.Q<ProgressBar>("LoadingProgress");
+   
+2. Per aggiornare la barra:
+   // Imposta il valore (0-1)
+   loadingBar.value = progress;
+   
+3. Per controllare la width della barra personalizzata:
+   // Puoi farlo via script se preferisci
+   // La width di ::after si aggiorna automaticamente con il value
+   
+4. Per aggiungere la classe "complete" quando finisce:
+   if (progress >= 1.0f) {
+       loadingBar.AddToClassList("complete");
+   } else {
+       loadingBar.RemoveFromClassList("complete");
+   }
+*/
+
+/* ====================================================
+   ANIMAZIONI EFFETTI SPECIALI
+   ==================================================== */
+
+/* Animazione titolo */
+.loading-title {
+    animation: titleGlow 3s infinite alternate;
+}
+
+@keyframes titleGlow {
+    0% {
+        text-shadow: 
+            2px 2px 4px rgba(0, 0, 0, 0.5),
+            0 0 0 rgba(255, 211, 136, 0);
+    }
+    100% {
+        text-shadow: 
+            2px 2px 4px rgba(0, 0, 0, 0.5),
+            0 0 20px rgba(255, 211, 136, 0.7);
+    }
+}
+
+/* Animazione suggerimento */
+.loading-tip {
+    animation: tipFade 8s infinite;
+}
+
+@keyframes tipFade {
+    0%, 100% { opacity: 0.7; }
+    50% { opacity: 1; }
+}
+
+/* Transizione per il contenuto */
+.loading-content {
+    animation: contentAppear 1s ease-out;
+}
+
+@keyframes contentAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.9) translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
