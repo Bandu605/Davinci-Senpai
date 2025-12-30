@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc39babeb84288340aaeff7b20830271, type: 3}
+  m_Name: UnecessaryLeggendaryWeaponLoot
+  m_EditorClassIdentifier: Assembly-CSharp::LootTable
+  lootItems:
+  - itemPrefab: {fileID: 626283308973130199, guid: bb1dce21e14b8784a9567967bc675b11, type: 3}
+    dropChance: 100
+    minQuantity: 1
+    maxQuantity: 1
+    guaranteed: 1
+  - itemPrefab: {fileID: 121267651097152001, guid: a9f55f61d8e5d8049995e3f377657cd8, type: 3}
+    dropChance: 100
+    minQuantity: 1
+    maxQuantity: 1
+    guaranteed: 1
+  - itemPrefab: {fileID: 3366055386241961162, guid: 2bcdc67691519fe4dad9469cde6a00c4, type: 3}
+    dropChance: 100
+    minQuantity: 1
+    maxQuantity: 1
+    guaranteed: 1
+  - itemPrefab: {fileID: 1461870547865731946, guid: 8416e716363802840ace05022afbfe97, type: 3}
+    dropChance: 100
+    minQuantity: 1
+    maxQuantity: 1
+    guaranteed: 1
+  - itemPrefab: {fileID: 8703928852728835996, guid: 47820dbe1ce94d84ca73f4e156d2430d, type: 3}
+    dropChance: 100
+    minQuantity: 1
+    maxQuantity: 1
+    guaranteed: 1
+  - itemPrefab: {fileID: 8706082975539126131, guid: b9ffd94203edc52498eef16917d34ed1, type: 3}
+    dropChance: 100
+    minQuantity: 1
+    maxQuantity: 1
+    guaranteed: 1
+  - itemPrefab: {fileID: 6983479386986970898, guid: f8aa7e1f845274a4d8623021e9f37b42, type: 3}
+    dropChance: 100
+    minQuantity: 1
+    maxQuantity: 1
+    guaranteed: 1
+  - itemPrefab: {fileID: 6645715699701999996, guid: 99f6f18724bfd724591c0a01f548629f, type: 3}
+    dropChance: 100
+    minQuantity: 1
+    maxQuantity: 1
+    guaranteed: 1
+  - itemPrefab: {fileID: 8111415619579573032, guid: dd99532b48b790c46becbe5d39582e1a, type: 3}
+    dropChance: 100
+    minQuantity: 1
+    maxQuantity: 1
+    guaranteed: 1
+  - itemPrefab: {fileID: 3401717405911709423, guid: fb0d4bdb53cba2b4489bcc659192ae82, type: 3}
+    dropChance: 100
+    minQuantity: 1
+    maxQuantity: 1
+    guaranteed: 1
+  - itemPrefab: {fileID: 1429990319520612117, guid: e3268c008cb21a14bb2717cd9294732f, type: 3}
+    dropChance: 100
+    minQuantity: 1
+    maxQuantity: 1
+    guaranteed: 1
+  - itemPrefab: {fileID: 7949184492411771514, guid: 724c5507b30d67b48a850e18a2c199eb, type: 3}
+    dropChance: 100
+    minQuantity: 1
+    maxQuantity: 1
+    guaranteed: 1
+  minDrops: 0
+  maxDrops: 50
+  useWeightedSystem: 0

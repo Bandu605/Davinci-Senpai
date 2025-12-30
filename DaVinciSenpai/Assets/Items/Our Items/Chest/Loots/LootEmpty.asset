@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc39babeb84288340aaeff7b20830271, type: 3}
+  m_Name: LootEmpty
+  m_EditorClassIdentifier: Assembly-CSharp::LootTable
+  lootItems:
+  - itemPrefab: {fileID: 7885358938048997608, guid: 9a07a61d0d2d56e41af24eded9c35eeb, type: 3}
+    dropChance: 100
+    minQuantity: 0
+    maxQuantity: 50
+    guaranteed: 1
+  minDrops: 0
+  maxDrops: 50
+  useWeightedSystem: 0
