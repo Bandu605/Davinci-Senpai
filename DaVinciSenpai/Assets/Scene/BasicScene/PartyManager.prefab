@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7471985064547049727
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1170567478421029630}
+  - component: {fileID: 1812524554426594489}
+  m_Layer: 0
+  m_Name: PartyManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1170567478421029630
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7471985064547049727}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 5.95596, y: 2.27166, z: 6.05806}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1812524554426594489
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7471985064547049727}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d446aca289924b46862b4902815b579, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartyManager
+  shitoPortrait: {fileID: 21300000, guid: 2e1377dc566a5b04f8cb2881cd9c2c72, type: 3}
+  vitruvianManPortrait: {fileID: 21300000, guid: 970dc8f8da37f054096eb0c7bcfc902b, type: 3}
+  ladyWithErminePortrait: {fileID: 21300000, guid: fb852a66a966cdf4dbdf52b24c8cde3d, type: 3}
+  musicianPortrait: {fileID: 21300000, guid: 2b8ca06190296f94086bbf42e4966885, type: 3}
+  monaLisaPortrait: {fileID: 21300000, guid: e994129021d14af4a911176fd47da8ec, type: 3}
+  allCharacters:
+  - characterSlot: 1
+    characterName: 
+    level: 0
+    portrait: {fileID: 0}
+    baseStats:
+      hp: 0
+      agility: 0
+      strength: 0
+      magic: 0
+      accuracy: 0
+    equipmentStats:
+      hp: 0
+      agility: 0
+      strength: 0
+      magic: 0
+      accuracy: 0
+    isUnlocked: 0
+  activeParty: 
+  activeCharacter: 1

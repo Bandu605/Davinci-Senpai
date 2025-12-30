@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e4bb13781aed20499c29d440e545dfe, type: 3}
+  m_Name: MovementAudioClips
+  m_EditorClassIdentifier: Assembly-CSharp::MovementAudioClips
+  walkFootsteps:
+  - {fileID: 8300000, guid: 6decab5ce45fbdd49a61aff049cedff1, type: 3}
+  - {fileID: 8300000, guid: ca7f36a4abae3794c9d7ee069a61452a, type: 3}
+  - {fileID: 8300000, guid: eefce72d5d57e314d947081c8b068037, type: 3}
+  - {fileID: 8300000, guid: 634ea9e2f984e1b41bf2febd5eb5a650, type: 3}
+  runFootsteps:
+  - {fileID: 8300000, guid: 2b0e56cc9a4530f4bb9bec69715a48d6, type: 3}
+  - {fileID: 8300000, guid: 47b9865054a15a6499488593a1919194, type: 3}
+  - {fileID: 8300000, guid: 68c2ce6ab64c1b247bbcaf469377b5d0, type: 3}
+  - {fileID: 8300000, guid: eca04134af72a6d43ab0f14ccaf86ac7, type: 3}
+  crouchFootsteps: []
+  jump: {fileID: 8300000, guid: d6848c4ebaf418d4c9592b82272de27c, type: 3}
+  land: {fileID: 0}
+  startRunning: {fileID: 0}
+  stopRunning: {fileID: 0}
+  startCrouching: {fileID: 0}
+  stopCrouching: {fileID: 0}
+  pickup: {fileID: 0}
+  interact: {fileID: 0}
+  isLoaded: 0
+  totalClips: 0

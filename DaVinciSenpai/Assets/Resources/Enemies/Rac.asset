@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdc100ae6fe83f143a8a705b4433fb86, type: 3}
+  m_Name: Rac
+  m_EditorClassIdentifier: Assembly-CSharp::EnemySO
+  enemyType: 6
+  enemyName: Rac
+  enemyPrefab: {fileID: 74728137575365967, guid: fbe2f5e0f82dddb4cb5a2609ae6c8cbf, type: 3}
+  level: 1
+  baseStats:
+  - hp: 400
+    agility: 30
+    strength: 12
+    magic: 40
+    accuracy: 35
+  - hp: 500
+    agility: 34
+    strength: 14
+    magic: 48
+    accuracy: 40
+  - hp: 650
+    agility: 38
+    strength: 16
+    magic: 57
+    accuracy: 45
+  - hp: 800
+    agility: 42
+    strength: 18
+    magic: 67
+    accuracy: 50
+  - hp: 1000
+    agility: 46
+    strength: 20
+    magic: 78
+    accuracy: 55
+  - hp: 1200
+    agility: 50
+    strength: 22
+    magic: 90
+    accuracy: 60
+  - hp: 1450
+    agility: 54
+    strength: 24
+    magic: 103
+    accuracy: 65
+  - hp: 1700
+    agility: 58
+    strength: 26
+    magic: 117
+    accuracy: 70
+  - hp: 2500
+    agility: 75
+    strength: 35
+    magic: 135
+    accuracy: 85
+  abilities:
+  - {fileID: 11400000, guid: 151b5f31e4e44cc4399d16b917d66b07, type: 2}
+  - {fileID: 11400000, guid: 8dae0a05dff5c4646bc0efd284afbb5b, type: 2}
+  - {fileID: 11400000, guid: f8eafafafdedea44d942c9122cdeb008, type: 2}
+  - {fileID: 11400000, guid: ba0f2f7c5e011ba4cbd246b37dd77ee1, type: 2}
+  - {fileID: 11400000, guid: bc78d5dc31a3ecd4f8d45e1cb052180a, type: 2}
+  - {fileID: 11400000, guid: 9defe089d13884846b0f197141611aa0, type: 2}
+  - {fileID: 11400000, guid: 0624ec77be1c4a54e9d85e7e29d7d114, type: 2}
+  - {fileID: 11400000, guid: 2a4deaf69eabe3d4da8c14aa93956490, type: 2}
+  - {fileID: 11400000, guid: ab65bd1587887a34a85e984d75023372, type: 2}
+  - {fileID: 11400000, guid: 5ed54e20c56ae234bbb33b105c3ca89a, type: 2}

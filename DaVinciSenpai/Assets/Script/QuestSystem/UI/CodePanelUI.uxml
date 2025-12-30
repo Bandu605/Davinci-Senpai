@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" 
+         xsi="http://www.w3.org/2001/XMLSchema-instance" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+    <ui:VisualElement class="code-panel-container">
+        
+        <!-- Header -->
+        <ui:Label class="panel-title" text="SECURITY TERMINAL" />
+        
+        <!-- Display del Codice -->
+        <ui:VisualElement class="display-container">
+            <ui:Label name="code-display" class="code-display" text="ENTER CODE" />
+        </ui:VisualElement>
+        
+        <!-- Keypad -->
+        <ui:VisualElement class="keypad-container">
+            <ui:VisualElement class="keypad-row">
+                <ui:Button name="button-1" class="number-button" text="1" />
+                <ui:Button name="button-2" class="number-button" text="2" />
+                <ui:Button name="button-3" class="number-button" text="3" />
+            </ui:VisualElement>
+            <ui:VisualElement class="keypad-row">
+                <ui:Button name="button-4" class="number-button" text="4" />
+                <ui:Button name="button-5" class="number-button" text="5" />
+                <ui:Button name="button-6" class="number-button" text="6" />
+            </ui:VisualElement>
+            <ui:VisualElement class="keypad-row">
+                <ui:Button name="button-7" class="number-button" text="7" />
+                <ui:Button name="button-8" class="number-button" text="8" />
+                <ui:Button name="button-9" class="number-button" text="9" />
+            </ui:VisualElement>
+            <ui:VisualElement class="keypad-row">
+                <ui:Button name="button-0" class="number-button" text="0" />
+                <ui:Button name="clear-button" class="action-button clear-button" text="CLEAR" />
+                <ui:Button name="submit-button" class="action-button submit-button" text="SUBMIT" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        
+        <!-- Istruzioni -->
+        <ui:Label class="instructions" text="Press ESC to close" />
+        
+    </ui:VisualElement>
+</ui:UXML>

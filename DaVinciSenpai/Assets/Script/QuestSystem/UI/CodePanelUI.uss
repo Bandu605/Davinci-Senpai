@@ -1,0 +1,131 @@
+/* Palette */
+:root {
+    --brown-900: #200A00;
+    --brown-800: #401400;
+    --brown-700: #601E00;
+    --brown-600: #802800;
+    --brown-500: #A03200;
+
+    --yellow-300: #FFE8C4;
+    --yellow-400: #FFD388;
+    --orange-500: #FF8C00;
+    --orange-600: #E67A00;
+    --orange-700: #CC6800;
+
+    --brown-transparent: rgba(64, 20, 0, 0.85);
+    --brown-semi-transparent: rgba(64, 20, 0, 0.6);
+    --yellow-transparent: rgba(255, 211, 136, 0.8);
+    --orange-transparent: rgba(255, 140, 0, 0.3);
+
+    --accent-success: #90EE90;
+    --accent-warning: #FFD700;
+    --accent-error: #FF6B6B;
+}
+
+/* Contenitore principale della UI */
+.code-panel-container {
+    width: 400px;
+    height: 500px;
+    background-color: var(--brown-transparent);
+    border-radius: 10px;
+    padding: 20px;
+
+    /* Flexbox per centrare a schermo */
+    display: flex;
+    flex-direction: column;
+    align-items: center;    /* centro orizzontale */
+    justify-content: center; /* centro verticale */
+    gap: 20px;
+    
+    /* Occupa tutto lo schermo */
+    position: relative;
+    margin: auto;
+}
+
+/* Root del UIDocument (aggiungi se non c'è già) */
+#unity-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+/* Titolo */
+.panel-title {
+    font-size: 24px;
+    color: var(--orange-500);
+    unity-font-style: bold;
+    margin-bottom: 10px;
+}
+
+/* Display del codice */
+.display-container {
+    width: 100%;
+    height: 60px;
+    background-color: var(--brown-800);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.code-display {
+    font-size: 22px;
+    color: var(--yellow-400);
+    unity-font-style: bold;
+}
+
+/* Tastierino numerico */
+.keypad-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center; /* Centra le righe orizzontalmente */
+}
+
+/* Righe di pulsanti */
+.keypad-row {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between; /* Spaziatura uniforme tra pulsanti */
+}
+
+/* Pulsanti numerici */
+.number-button {
+    width: 60px;
+    height: 60px;
+    background-color: var(--brown-700);
+    color: var(--yellow-400);
+    font-size: 20px;
+    border-radius: 6px;
+    unity-font-style: bold;
+}
+
+/* Pulsanti azione */
+.action-button {
+    width: 60px;
+    height: 60px;
+    border-radius: 6px;
+    font-size: 16px;
+    unity-font-style: bold;
+}
+
+.clear-button {
+    background-color: var(--orange-500);
+    color: #fff;
+}
+
+.submit-button {
+    background-color: var(--accent-success);
+    color: #000;
+}
+
+/* Istruzioni */
+.instructions {
+    font-size: 14px;
+    color: var(--yellow-300);
+    margin-top: 10px;
+}

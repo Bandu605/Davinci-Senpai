@@ -1,0 +1,167 @@
+/* Dialogue System Styles - Unity Compatible */
+.dialogue-panel {
+    background-color: rgba(32, 10, 0, 0.95);
+    border: 3px solid #802800;
+    border-radius: 16px;
+    position: absolute;
+    width: 90%;
+    height: auto;
+    bottom: 40px;
+    align-self: center;
+    flex-direction: column;
+}
+
+/* Speaker Panel */
+.speaker-panel {
+    background-color: #601E00;
+    border-bottom: 2px solid #802800;
+    border-top-left-radius: 13px;
+    border-top-right-radius: 13px;
+    padding: 12px 20px;
+    flex-direction: row;
+    align-items: center;
+    height: 60px;
+}
+
+.speaker-portrait {
+    width: 50px;
+    height: 50px;
+    background-color: #401400;
+    border: 2px solid #FF8C00;
+    border-radius: 8px;
+    margin-right: 15px;
+}
+
+.speaker-name {
+    color: #FFD388;
+    font-size: 18px;
+    font-weight: bold;
+    -unity-font-style: bold;
+    -unity-text-align: middle-left;
+}
+
+/* Dialogue Content */
+.dialogue-content {
+    flex-direction: column;
+    flex-grow: 1;
+    min-height: 120px;
+}
+
+/* Dialogue Text */
+.dialogue-text {
+    color: #FFE8C4;
+    font-size: 15px;
+    padding: 20px;
+    -unity-text-align: upper-left;
+    -unity-word-wrap: true;
+    white-space: normal;
+}
+
+/* Choices Container */
+.choices-container {
+    flex-direction: column;
+    padding: 0px 20px 12px 20px;
+    gap: 6px;
+}
+
+/* Choice Buttons */
+.choice-button {
+    background-color: #401400;
+    border: 1px solid #802800;
+    border-radius: 6px;
+    padding: 12px 16px;
+    color: #FFE8C4;
+    font-size: 13px;
+    -unity-text-align: middle-left;
+    -unity-word-wrap: true;
+    white-space: normal;
+}
+
+.choice-button:hover {
+    background-color: rgba(255, 140, 0, 0.2);
+    border-color: #FF8C00;
+    color: #FFD388;
+}
+
+/* Button Container */
+.button-container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    background-color: #401400;
+    border-top: 1px solid #802800;
+    border-bottom-left-radius: 13px;
+    border-bottom-right-radius: 13px;
+    height: 60px;
+}
+
+/* Continue Button */
+.continue-button {
+    background-color: #FF8C00;
+    color: #200A00;
+    border-width: 0px;
+    border-radius: 6px;
+    padding: 10px 20px;
+    font-size: 13px;
+    font-weight: bold;
+    -unity-font-style: bold;
+    min-width: 100px;
+}
+
+.continue-button:hover {
+    background-color: #E67A00;
+}
+
+/* Scene Continue Button */
+.scene-continue-button {
+    background-color: #FF8C00;
+    color: #200A00;
+    border-width: 0px;
+    border-radius: 6px;
+    padding: 12px 24px;
+    font-size: 14px;
+    font-weight: bold;
+    -unity-font-style: bold;
+    min-width: 200px;
+}
+
+.scene-continue-button:hover {
+    background-color: #E67A00;
+}
+
+/* Skip Button */
+.skip-button {
+    background-color: transparent;
+    color: #FFE8C4;
+    border: 1px solid #802800;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-size: 12px;
+}
+
+.skip-button:hover {
+    background-color: rgba(128, 40, 0, 0.3);
+    color: #FFD388;
+    border-color: #FF8C00;
+}
+
+/* Classi per gestire contenuti lunghi - Unity Compatible */
+.dialogue-text-long {
+    -unity-text-overflow-position: overflow;
+    max-height: 200px;
+    overflow-y: scroll;
+}
+
+.choices-container-many {
+    max-height: 150px;
+    overflow-y: scroll;
+}
+
+.dialogue-panel-tall {
+    max-height: 500px;
+}
+
+.dialogue-panel-very-tall {
+    max-height: 600px;
+}

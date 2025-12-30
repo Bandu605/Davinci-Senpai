@@ -1,0 +1,325 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 922b81b5d24c8f540ba2fac51fa049b5, type: 3}
+  m_Name: WorldPrefabDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::WorldPrefabDatabase
+  entries:
+  - prefabID: DamaConErmellino
+    prefab: {fileID: 5028830684817682489, guid: 89f70a9cb1b3dd145a51a9031d35fcc6, type: 3}
+  - prefabID: Leonardo
+    prefab: {fileID: 3950660730371274159, guid: 252426d4af7251f4ea78817fe3cfec18, type: 3}
+  - prefabID: Monna Lisa - FirstDialogue
+    prefab: {fileID: 7399787881736151347, guid: f1179d30cc11c2b448f5f0bb5d2aaebb, type: 3}
+  - prefabID: Monna Lisa - SecondDialogue
+    prefab: {fileID: 7399787881736151347, guid: 11c9206f0ac07154cb60342760b5212d, type: 3}
+  - prefabID: Musico
+    prefab: {fileID: 7081314887506170773, guid: 452b53aeee553284abd16ec63f52537d, type: 3}
+  - prefabID: Rac-FirstDialogue
+    prefab: {fileID: 74728137575365967, guid: 432186c532501424f84de61308ba68a8, type: 3}
+  - prefabID: Rac-SecondDialogue
+    prefab: {fileID: 74728137575365967, guid: 60572aff82649f24a93e49051cbac7c1, type: 3}
+  - prefabID: UV
+    prefab: {fileID: 150596630743887014, guid: ab14d95a44be37e479f1a4d13b830997, type: 3}
+  - prefabID: Adept's Legwraps
+    prefab: {fileID: 7002301484381437665, guid: 618713813dd8f3c46b5a409c2f78ab92, type: 3}
+  - prefabID: Apprentice's Cap
+    prefab: {fileID: 8142690160400765933, guid: 90e63da81c29a42449f12b84221eebca, type: 3}
+  - prefabID: Chainmail
+    prefab: {fileID: 9136762054004933630, guid: 737bad51aa0fd4b4a84b150cc955e590, type: 3}
+  - prefabID: Channeler's Focus
+    prefab: {fileID: 7746427634347729339, guid: da6c246b2278700458155574b6dc4853, type: 3}
+  - prefabID: Greaves
+    prefab: {fileID: 7243062608765730734, guid: 36b5569f49473254b8c8716325dfb08f, type: 3}
+  - prefabID: Iron Gauntlets
+    prefab: {fileID: 6382727729826856877, guid: c65d6ff5ad8a8c04d92bde47f37a3c9e, type: 3}
+  - prefabID: Leather Cap
+    prefab: {fileID: 1004023960150905140, guid: add664b6ced00ff4998048f5817b55fe, type: 3}
+  - prefabID: Reinforced Greaves
+    prefab: {fileID: 7195243719435933530, guid: 971bdf5f4a7e6b047a0585632a540491, type: 3}
+  - prefabID: Sandals of the Apprentice
+    prefab: {fileID: 5896752044370929118, guid: a63c0caffb889094eb181a6f0c00de74, type: 3}
+  - prefabID: Scholar's Garb
+    prefab: {fileID: 1606358542410762166, guid: da746cdeda63ba843a08ec990bbc7046, type: 3}
+  - prefabID: Boots of Seven Leagues
+    prefab: {fileID: 4189889534544358919, guid: 138eeef15fb25574ea2308dcff2f9294, type: 3}
+  - prefabID: Crown of the Archmage
+    prefab: {fileID: 8062085628713989267, guid: f2fcc51a3e1ec6c45840dfd21d179e83, type: 3}
+  - prefabID: Dragon Scale Mail
+    prefab: {fileID: 7519887651154610287, guid: 8ece66e9624c0bd4f90b0da9d3d890ed, type: 3}
+  - prefabID: Ethereal Stride
+    prefab: {fileID: 3703956958500242626, guid: 0dc2275ebf99f5246b4219ecd3b5f6bd, type: 3}
+  - prefabID: Fists of the Titan
+    prefab: {fileID: 552227188363757323, guid: 754f0ad98e2beb74d90e10da94efc69a, type: 3}
+  - prefabID: Greaves of the Colossus
+    prefab: {fileID: 7582309051126343542, guid: 7c173aea7db6efa48b167f0bc098b126, type: 3}
+  - prefabID: Helm of the Champion
+    prefab: {fileID: 4774729000630396413, guid: e42f8a39bd99259488f4b116956ccea5, type: 3}
+  - prefabID: Mantle of the Moon
+    prefab: {fileID: 5431287432529608647, guid: 0ec086f28e5c9ca48b5c16b4dd687181, type: 3}
+  - prefabID: Soulweaver's Touch
+    prefab: {fileID: 2377289732407267537, guid: 221711fd95d5d9242867c3bae15653fe, type: 3}
+  - prefabID: Titanic Legplates
+    prefab: {fileID: 2504025498650758198, guid: 2b89b68ba2b61a7438cdb023dd551a38, type: 3}
+  - prefabID: Aetherweave Tunic
+    prefab: {fileID: 6696929491854812061, guid: e42f0b0890f5130429e25bdc13007b7b, type: 3}
+  - prefabID: Crown of the Void
+    prefab: {fileID: 1247298562861991604, guid: 202351e324cbceb43907688a6c824604, type: 3}
+  - prefabID: Dancer's Grace
+    prefab: {fileID: 9177969944946031237, guid: 41f70a868b68d4b4382d7b42315c1505, type: 3}
+  - prefabID: Godsmith's Vise
+    prefab: {fileID: 2081552526176114590, guid: e9e4e85834429254ea511538f8b68459, type: 3}
+  - prefabID: Heart of the Mountain
+    prefab: {fileID: 7716064677435761701, guid: fb72ed936101ac448bce601a79472839, type: 3}
+  - prefabID: Jaws of the Beast
+    prefab: {fileID: 5910045117293559944, guid: 33f11feb8f7a1c143bedd4d3133fb864, type: 3}
+  - prefabID: Leviathan's Fins
+    prefab: {fileID: 4358430397872100631, guid: 48645728be215204199901aa044f22d6, type: 3}
+  - prefabID: Pillars of Creation
+    prefab: {fileID: 6167807563897046000, guid: 0f7b6a7cc0a8fbd4d924d37aaf7d2905, type: 3}
+  - prefabID: Siegebreaker Stompers
+    prefab: {fileID: 4368952165074104311, guid: 885c1a99022ba38409df8f2a5afea585, type: 3}
+  - prefabID: Weaver's Loom
+    prefab: {fileID: 2934509461540870343, guid: 3d93169e9fd9624459253bc699e3fe2c, type: 3}
+  - prefabID: Cuisses of the Juggernaut
+    prefab: {fileID: 5341701474089723374, guid: f4356ea2bf72df8448e7f2fc695fb6af, type: 3}
+  - prefabID: Gauntlets of Precision
+    prefab: {fileID: 3892599032130601449, guid: 2063f45027d6bbc41b6e0b3391751b29, type: 3}
+  - prefabID: Gloves of the Prodigy
+    prefab: {fileID: 2220442199519879470, guid: a9534070aa6f0bf42bbc94ecbf2cb755, type: 3}
+  - prefabID: Head of Insight
+    prefab: {fileID: 197184270996036738, guid: fecf83120fb59434f87346978c4fe160, type: 3}
+  - prefabID: Leggings of the Fox
+    prefab: {fileID: 6308863710009872842, guid: bf0da7edc8cba6f41a92100f78acc616, type: 3}
+  - prefabID: Plate Carrier of Might
+    prefab: {fileID: 1634221801644591447, guid: b9b68385f38f5a1449072cf9d446c475, type: 3}
+  - prefabID: Slippers of the Muse
+    prefab: {fileID: 1449884110432707842, guid: 731f20d2021bd5e468a8a0e0e766fe88, type: 3}
+  - prefabID: Sprinting Sabatons
+    prefab: {fileID: 8812232102233627457, guid: dc4d20ba3cfa64147946e4dfaad2e7ef, type: 3}
+  - prefabID: Vestment of Power
+    prefab: {fileID: 7435138560512310269, guid: 3769f34299dbc074b842602da46ec596, type: 3}
+  - prefabID: Visor of Valor
+    prefab: {fileID: 8840973001966481119, guid: 5ccd8b64206895a49ab5cf696e512758, type: 3}
+  - prefabID: Boots of Silent Treading
+    prefab: {fileID: 3067588833198343358, guid: 776076306333b974196fd0e6b7584ccb, type: 3}
+  - prefabID: Boots of Striding
+    prefab: {fileID: 4313075516381513499, guid: 824a40ac7d50eae4c9cc3c6857e381eb, type: 3}
+  - prefabID: Breastplate
+    prefab: {fileID: 4075450642182206034, guid: 2154dbffd6e469f41b9303eb91833f23, type: 3}
+  - prefabID: Breeches of Haste
+    prefab: {fileID: 1141298402277397671, guid: e28853cd67923b649bb0a4c1faca1bab, type: 3}
+  - prefabID: Grips of Finecasting
+    prefab: {fileID: 1997740503983217330, guid: 23148b0f1afd5864f88a57ff056ad682, type: 3}
+  - prefabID: Grips of the Bear
+    prefab: {fileID: 7579410156757503111, guid: 656d46911efeab548aec7ade0291df73, type: 3}
+  - prefabID: Helm of Clarity
+    prefab: {fileID: 4265549337447217313, guid: 30eceb61d7a0ce141afc03b73abcb670, type: 3}
+  - prefabID: Poleyns of Stability
+    prefab: {fileID: 6546419584832085764, guid: 26723918e7f092b408fe18248de9e2ba, type: 3}
+  - prefabID: Robe of Shielding
+    prefab: {fileID: 4678932019834145102, guid: 33648641b4ed8714ea4f967b871d0c11, type: 3}
+  - prefabID: Warrior's Coif
+    prefab: {fileID: 4390429173350649339, guid: 404754afdbdec3141a639ea97f0929ec, type: 3}
+  - prefabID: GoldenChest
+    prefab: {fileID: 3987861244289723313, guid: c569f97daa2cfdc4e8129019ef52b66f, type: 3}
+  - prefabID: GoldenChestLocked
+    prefab: {fileID: 6745625096728000866, guid: 550ba38ac0e45314cb45e2e91ec89fe7, type: 3}
+  - prefabID: TutorialChest
+    prefab: {fileID: 3987861244289723313, guid: 6eb6d6c4cb7fedc46945090037619e06, type: 3}
+  - prefabID: TutorialChestLocked
+    prefab: {fileID: 6745625096728000866, guid: d52e4c94169f78a40b3456da7bb375ea, type: 3}
+  - prefabID: Adventurer's Stew
+    prefab: {fileID: 8785235691338219313, guid: 6b7f8a17fa6468243b77ebea67e9fd6f, type: 3}
+  - prefabID: Cake
+    prefab: {fileID: 1866835694228621572, guid: b629ed96d7da43a459dc3b3914f32feb, type: 3}
+  - prefabID: Peach
+    prefab: {fileID: 8464004334389122459, guid: 512140760f6f18c4193aaca7d0bbfa79, type: 3}
+  - prefabID: Pizza
+    prefab: {fileID: 5257878007748760244, guid: baba591a99d8ab74eb67303e9cca12e5, type: 3}
+  - prefabID: ChestKey
+    prefab: {fileID: 5112780347913269306, guid: bcb0520974d8d3e42a6777362769a1df, type: 3}
+  - prefabID: Accuracy Tonic
+    prefab: {fileID: 3244785457392028056, guid: 00a1e0ac0a587b2488931872ea49c587, type: 3}
+  - prefabID: Agility Tonic
+    prefab: {fileID: 7925194248584454885, guid: 4dddba478d036c84198611fab1e2d4b0, type: 3}
+  - prefabID: 'Greater Health Potion '
+    prefab: {fileID: 345511469535052088, guid: af918c44517512f46a4244a24572f1dd, type: 3}
+  - prefabID: Health Potion
+    prefab: {fileID: 7039480825855367785, guid: 6981dbf6cd208604d95acca53ca0f49a, type: 3}
+  - prefabID: Magic Tonic
+    prefab: {fileID: 5423958620648089784, guid: 1edf8d5e7d4ba224485527c80ff1cff5, type: 3}
+  - prefabID: Minor Health Potion
+    prefab: {fileID: 3996118629537535927, guid: c6299efaaa5d905418cb0e5f21352308, type: 3}
+  - prefabID: Strength Tonic
+    prefab: {fileID: 8228923855215939286, guid: 3c3c15d777e49f64883d6174908d5c2f, type: 3}
+  - prefabID: Angel's Carbuncle
+    prefab: {fileID: 8107483748587126567, guid: bfff1c269ea38f84db61d8d4df4a2b31, type: 3}
+  - prefabID: Saint's Tear
+    prefab: {fileID: 5048991762731275426, guid: ce810799c81f61d418fa55f8edbdff26, type: 3}
+  - prefabID: Savior's Heart
+    prefab: {fileID: 8605401641742121628, guid: b651090d642b62548ab87370c96183e0, type: 3}
+  - prefabID: Scholar's Obsidian
+    prefab: {fileID: 4919311149792335489, guid: e94b1cf67b1d44143a730f1f5b9dc51e, type: 3}
+  - prefabID: Smile of the Lady
+    prefab: {fileID: 7083567340122587790, guid: b36d4c748f916194c8b7d209c0b1a307, type: 3}
+  - prefabID: Vitruvian Core
+    prefab: {fileID: 9121257804520776174, guid: c31fea53f7edf1a4f8967b19d300bab1, type: 3}
+  - prefabID: Clash Shield
+    prefab: {fileID: 1547999987418835794, guid: 8cdffb48772c9984095b42930b75b14d, type: 3}
+  - prefabID: Wooden Round Shield
+    prefab: {fileID: 993282984445019042, guid: 6617b0894383388459622f92a2c92d31, type: 3}
+  - prefabID: Centurion's Shield
+    prefab: {fileID: 7341948076553289288, guid: 20d6e9d3f1ec4214d98758f7dcfbe950, type: 3}
+  - prefabID: Fjord Warden's Shield
+    prefab: {fileID: 7779402206176962257, guid: 99d3e60cb7accb74a90d091e45c1995f, type: 3}
+  - prefabID: Iron Tide Shield
+    prefab: {fileID: 5713846299405527534, guid: fd76eaf683bab5249b3e58ca7f9402ab, type: 3}
+  - prefabID: Crystalline Soul Shield
+    prefab: {fileID: 7243517634045289978, guid: 3846681aca39b764cb0ffb1f63cb396c, type: 3}
+  - prefabID: Shield of the Aquila
+    prefab: {fileID: 2637236071624942642, guid: e67a8563ada96894fbd1c330aa9bddf3, type: 3}
+  - prefabID: Winter Sky Shield
+    prefab: {fileID: 5866503174815750949, guid: b676b12ba379128478496855f1140c52, type: 3}
+  - prefabID: Lone Wolf's Shield
+    prefab: {fileID: 4071147693165324766, guid: c859e6353c894de4199d21d7a938a387, type: 3}
+  - prefabID: Scutum
+    prefab: {fileID: 7371371850766698499, guid: 81ce0b596b37547409d223a76452e435, type: 3}
+  - prefabID: Ursus Shield
+    prefab: {fileID: 7181716302761967158, guid: 628f336688e0c4d4aa31f96404b93565, type: 3}
+  - prefabID: Bossed Shield
+    prefab: {fileID: 4595531742050121228, guid: 75bb0da78392ec94b8b7fff3c51c7985, type: 3}
+  - prefabID: Engraved Steel Shield
+    prefab: {fileID: 8729206865791806742, guid: f93bf1ccf7a461043a7ffaab107b76f6, type: 3}
+  - prefabID: Apprentice's Staff
+    prefab: {fileID: 6813896432200967993, guid: d044eb83a1b0a0841a1fe46ff4105aaf, type: 3}
+  - prefabID: Broadsword
+    prefab: {fileID: 2632350003395244723, guid: ab7eeb9fd5f032745a68b80034627e9d, type: 3}
+  - prefabID: Cadet's Small Sword
+    prefab: {fileID: 1337436663323137052, guid: da0e1b65abbae234bb86ce69820b310d, type: 3}
+  - prefabID: Fencing Sword
+    prefab: {fileID: 2658697122786797128, guid: 7940e4584e981c945b95cf5f56383dff, type: 3}
+  - prefabID: Novice's Rapier
+    prefab: {fileID: 2496221979188864836, guid: 22ac63f8de0bc02499e0e3a05e11cc48, type: 3}
+  - prefabID: Sharp Dagger
+    prefab: {fileID: 6254119650093977247, guid: af99779f87a9ed548b628dffba0444b6, type: 3}
+  - prefabID: Short Steel Sword
+    prefab: {fileID: 3554744697024657058, guid: 325c646a5a0c8a54c828d3078b901dfd, type: 3}
+  - prefabID: Used Gladius - shito's brush
+    prefab: {fileID: 6948437516538595838, guid: d666fb39d9c83804ba94950ad8cb1540, type: 3}
+  - prefabID: Wayfarer's Blade
+    prefab: {fileID: 6369066711188890278, guid: e2a98921cdff3274d9fd5ecaeb921dab, type: 3}
+  - prefabID: Worn Falchion
+    prefab: {fileID: 7648562435986482641, guid: ff75213d306bfb9479238423abed8ae3, type: 3}
+  - prefabID: Wrought Iron Blade
+    prefab: {fileID: 3425110969247164929, guid: 81d62d24b50c50b489cd87b4c1e238a7, type: 3}
+  - prefabID: Bronze Dragon Sword
+    prefab: {fileID: 6489574910100860381, guid: a2bd4f07395fed242819f1b97ec912f3, type: 3}
+  - prefabID: Cyclone Scythe
+    prefab: {fileID: 1002320650562428376, guid: 392263773987a8d4a9f2f8abb9cb6f84, type: 3}
+  - prefabID: Griffin Sword
+    prefab: {fileID: 7311020720022872357, guid: 12e7dbeffb7569940945b7e1b728e0e1, type: 3}
+  - prefabID: Inquisitor's Sword
+    prefab: {fileID: 8314340505298751762, guid: 8cfe93734e2237540b93ea4e9ca67ed2, type: 3}
+  - prefabID: Phoenix Sword
+    prefab: {fileID: 3201712223698950695, guid: a29f49893a485f541b825e094bd0f032, type: 3}
+  - prefabID: Scythe of the Lich
+    prefab: {fileID: 9181390309526606148, guid: 2f27bff1d2015c84787c6ab329294920, type: 3}
+  - prefabID: Soul Reaper
+    prefab: {fileID: 2217376040060229794, guid: 28f287eaddfb31347811bf834da84681, type: 3}
+  - prefabID: Staff of the Archmage
+    prefab: {fileID: 8026075183148438795, guid: 531b94cab87c35745b5a5f6f2100c839, type: 3}
+  - prefabID: Staff of the Void
+    prefab: {fileID: 2376158156343814308, guid: bf5fc2acf6c9f7e4fa4d6ecf2268c23c, type: 3}
+  - prefabID: Sword of Balance
+    prefab: {fileID: 4747112961881561719, guid: b25b00abe31f07f4695024e66ba0d649, type: 3}
+  - prefabID: Sword of Oblivion
+    prefab: {fileID: 7941953403224322650, guid: 2348dc61d865a6b49aa60d5dd7b0b62f, type: 3}
+  - prefabID: Sword of the Rising Sun
+    prefab: {fileID: 9160105932663041575, guid: 22d40e36de2bf104db05fe527fb9ee8b, type: 3}
+  - prefabID: Sword of Time
+    prefab: {fileID: 70069767650043871, guid: 941934ceb436a0846b58a7f99f26fff3, type: 3}
+  - prefabID: Unicorn Sword
+    prefab: {fileID: 2206019616464688866, guid: 287a5f50f4bdb6247ad4a8e75a983d28, type: 3}
+  - prefabID: Vortex Sword
+    prefab: {fileID: 8030477950430398782, guid: 8ccd0ca9587d2fd46bf8f7d7656752e3, type: 3}
+  - prefabID: Aethereal Conduit
+    prefab: {fileID: 626283308973130199, guid: bb1dce21e14b8784a9567967bc675b11, type: 3}
+  - prefabID: Creator's Sword
+    prefab: {fileID: 121267651097152001, guid: a9f55f61d8e5d8049995e3f377657cd8, type: 3}
+  - prefabID: Eclipse Scythe
+    prefab: {fileID: 3366055386241961162, guid: 2bcdc67691519fe4dad9469cde6a00c4, type: 3}
+  - prefabID: Elder Wand
+    prefab: {fileID: 1461870547865731946, guid: 8416e716363802840ace05022afbfe97, type: 3}
+  - prefabID: Excalibur
+    prefab: {fileID: 8703928852728835996, guid: 47820dbe1ce94d84ca73f4e156d2430d, type: 3}
+  - prefabID: Final Justice
+    prefab: {fileID: 8706082975539126131, guid: b9ffd94203edc52498eef16917d34ed1, type: 3}
+  - prefabID: Leonardo's Sword
+    prefab: {fileID: 6983479386986970898, guid: f8aa7e1f845274a4d8623021e9f37b42, type: 3}
+  - prefabID: Ragnell
+    prefab: {fileID: 6645715699701999996, guid: 99f6f18724bfd724591c0a01f548629f, type: 3}
+  - prefabID: Scythe of Fate
+    prefab: {fileID: 8111415619579573032, guid: dd99532b48b790c46becbe5d39582e1a, type: 3}
+  - prefabID: Starry Sky
+    prefab: {fileID: 3401717405911709423, guid: fb0d4bdb53cba2b4489bcc659192ae82, type: 3}
+  - prefabID: Sword of Infinity
+    prefab: {fileID: 1429990319520612117, guid: e3268c008cb21a14bb2717cd9294732f, type: 3}
+  - prefabID: Zantetsuken
+    prefab: {fileID: 7949184492411771514, guid: 724c5507b30d67b48a850e18a2c199eb, type: 3}
+  - prefabID: Artist's Sword
+    prefab: {fileID: 7617793164381511843, guid: 829bce7f6a8fd2f47bd73365c71c2b18, type: 3}
+  - prefabID: Eternal Blade
+    prefab: {fileID: 7708913380410284595, guid: c4211624fcc14ae458d340252e252cb7, type: 3}
+  - prefabID: Executioner's Sword
+    prefab: {fileID: 7440789864189009682, guid: 239bdd8ecbb5e88449f574f3a4f185d7, type: 3}
+  - prefabID: Forest Sword
+    prefab: {fileID: 7468262351906445991, guid: 574ad6aeaf5483942ad37cfd41a142dd, type: 3}
+  - prefabID: Guild Sword
+    prefab: {fileID: 8763723143592261718, guid: afcde7b4bca333141b0b43897d40b15e, type: 3}
+  - prefabID: Harvest Moon Scythe
+    prefab: {fileID: 5599557473654893938, guid: 366b1c3cec5f0644aa98dc935e35d6d6, type: 3}
+  - prefabID: Lone Wolf's Sword
+    prefab: {fileID: 3459361467302861504, guid: 00e173e54fe22f94fbdcd393f6ad16c0, type: 3}
+  - prefabID: Reaper's Toll
+    prefab: {fileID: 5390530056046580148, guid: 2aa1d8cb7276c5943ba4e2514ed5d06a, type: 3}
+  - prefabID: Staff of Healing Light
+    prefab: {fileID: 1420948428883966106, guid: b39af6a57825a4041bf39c194bfa03fe, type: 3}
+  - prefabID: Swan Sword
+    prefab: {fileID: 4423419581381653292, guid: bef53e545f7e99e4abd7fd754534a06d, type: 3}
+  - prefabID: Sword of Precision
+    prefab: {fileID: 2007328017356282530, guid: 87419a81f8d68374f87b8be05e5dfd7f, type: 3}
+  - prefabID: Sword of Sober Flame
+    prefab: {fileID: 4582788594524224688, guid: 21bf2e925a1afbf489986f0845b5e6cd, type: 3}
+  - prefabID: Sword of Victory
+    prefab: {fileID: 7968547888986701204, guid: fc08c475bf409694f8b5b7621c9a204c, type: 3}
+  - prefabID: Blade of the Wind
+    prefab: {fileID: 2009759926920857490, guid: 9644b972cc7b2fb4ba1f5d373d07e913, type: 3}
+  - prefabID: Crescent Moon Blade
+    prefab: {fileID: 4619614474461021802, guid: c72d6558b48a726469e5544081cadd3f, type: 3}
+  - prefabID: Double-Edged Sword
+    prefab: {fileID: 1321954700075756393, guid: cbb287dd4f097094983b2795de19f26e, type: 3}
+  - prefabID: Eaglet Sword
+    prefab: {fileID: 1448845828260250496, guid: 49fb7ae7800dafc4283fa4195e56cde4, type: 3}
+  - prefabID: Fox's Sword
+    prefab: {fileID: 1086907183184572205, guid: 2942e8b3e3fbd8f4cb56fc719a445392, type: 3}
+  - prefabID: Gleaming Striker
+    prefab: {fileID: 6151084100131361568, guid: e46a9faf3d927834f871d532599538b6, type: 3}
+  - prefabID: Guardian's Sword
+    prefab: {fileID: 927846809677449262, guid: 600a1f483a1828144ab3a77655e20a77, type: 3}
+  - prefabID: Hunter's Sword
+    prefab: {fileID: 3247058654051686978, guid: 04e72b33799319145a034a60e6ec121f, type: 3}
+  - prefabID: Staff of the Elements
+    prefab: {fileID: 5673202294279153568, guid: 695373707fc876a4d84e2322cd02276d, type: 3}
+  - prefabID: Standard Claymore
+    prefab: {fileID: 544293426132608921, guid: b3d5aae279c20614da0be72169c932bb, type: 3}
+  - prefabID: Warrior's Sword
+    prefab: {fileID: 811520840950652069, guid: dc56efe5c88b37a4886c3d8d83257b31, type: 3}

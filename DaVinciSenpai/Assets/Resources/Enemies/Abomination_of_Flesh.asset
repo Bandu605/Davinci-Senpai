@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdc100ae6fe83f143a8a705b4433fb86, type: 3}
+  m_Name: Abomination_of_Flesh
+  m_EditorClassIdentifier: Assembly-CSharp::EnemySO
+  enemyType: 3
+  enemyName: Abomination of Flesh
+  enemyPrefab: {fileID: 8279539916959214014, guid: ea99067eb4756bb4bb063b5a9060bc66, type: 3}
+  level: 1
+  baseStats:
+  - hp: 200
+    agility: 5
+    strength: 20
+    magic: 0
+    accuracy: 25
+  - hp: 300
+    agility: 6
+    strength: 24
+    magic: 0
+    accuracy: 30
+  - hp: 400
+    agility: 7
+    strength: 30
+    magic: 0
+    accuracy: 37
+  abilities:
+  - {fileID: 11400000, guid: a7b4422b24665ed4bb534acab8724ab0, type: 2}
+  - {fileID: 11400000, guid: c8f73bc9ad520d34f8d57c67ca98851c, type: 2}
+  - {fileID: 11400000, guid: f4517b82c195c4044956ce6036a270a0, type: 2}

@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdc100ae6fe83f143a8a705b4433fb86, type: 3}
+  m_Name: Ink_Gargoyle
+  m_EditorClassIdentifier: Assembly-CSharp::EnemySO
+  enemyType: 1
+  enemyName: Ink Gargoyle
+  enemyPrefab: {fileID: 8274816083632122762, guid: 0f52b3762de086448b24c23dbd00ca3f, type: 3}
+  level: 1
+  baseStats:
+  - hp: 150
+    agility: 10
+    strength: 22
+    magic: 5
+    accuracy: 35
+  - hp: 225
+    agility: 12
+    strength: 26
+    magic: 6
+    accuracy: 42
+  - hp: 300
+    agility: 15
+    strength: 33
+    magic: 7
+    accuracy: 52
+  abilities:
+  - {fileID: 11400000, guid: 4f7cf2d349a328a4981f1c40111072f6, type: 2}
+  - {fileID: 11400000, guid: 198fd074d0eb3144c9d139774e73ac87, type: 2}
+  - {fileID: 11400000, guid: e3b9845e932867c4abc448e798928fd0, type: 2}

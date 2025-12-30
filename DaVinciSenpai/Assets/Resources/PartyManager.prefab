@@ -1,0 +1,127 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7659094478571471958
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8403510024701513671}
+  - component: {fileID: 4485042479119231994}
+  m_Layer: 0
+  m_Name: PartyManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8403510024701513671
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7659094478571471958}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 5.95596, y: 2.27166, z: 6.05806}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4485042479119231994
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7659094478571471958}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d446aca289924b46862b4902815b579, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartyManager
+  shitoPortrait: {fileID: 21300000, guid: 2e1377dc566a5b04f8cb2881cd9c2c72, type: 3}
+  vitruvianManPortrait: {fileID: 21300000, guid: 970dc8f8da37f054096eb0c7bcfc902b, type: 3}
+  ladyWithErminePortrait: {fileID: 21300000, guid: fb852a66a966cdf4dbdf52b24c8cde3d, type: 3}
+  musicianPortrait: {fileID: 21300000, guid: 2b8ca06190296f94086bbf42e4966885, type: 3}
+  monaLisaPortrait: {fileID: 21300000, guid: e994129021d14af4a911176fd47da8ec, type: 3}
+  shitoAbilities:
+  - {fileID: 6433670640498611314, guid: c635e79431ebadf4ea840b8b03b0d58f, type: 3}
+  - {fileID: 6923857599413415045, guid: 421fb6b63c0219046922a621254cb61a, type: 3}
+  - {fileID: 3896673960011791293, guid: 3b27f44066848ac498b331ec04da7c71, type: 3}
+  - {fileID: 723474782901633596, guid: dab32fa70d2fc124f9a51193fd2df7a4, type: 3}
+  - {fileID: 2843658826920686797, guid: fc1a446973c212348b29b520ea1ae0b8, type: 3}
+  - {fileID: 7198286460568720876, guid: 6058099e5a728554ebe9ec0deb922e31, type: 3}
+  - {fileID: 5715967314620339645, guid: 11458e2da3f83d146a4e82cb14024499, type: 3}
+  - {fileID: 3488265258874395874, guid: ac55d738d8d123643a64feeff7055e47, type: 3}
+  - {fileID: 6181212045054289900, guid: 769b98c2bd0ba4349b24924cce3dce4e, type: 3}
+  - {fileID: 1284289613276844336, guid: a0e0f090a258e08499a982e070e3675c, type: 3}
+  vitruvianAbilities:
+  - {fileID: 8921639724867928557, guid: ffd5f058968b3bc4394122a980fb670a, type: 3}
+  - {fileID: 98596099766353555, guid: 0e0f56439325914488cffbb4ee1960ab, type: 3}
+  - {fileID: 5945257239638817063, guid: 4f9c355cb5a7cc449bd5253544b96d0e, type: 3}
+  - {fileID: 1569707871108162587, guid: ac2ea28b7049249459bac0b1cdcf1794, type: 3}
+  - {fileID: 4675987652582808496, guid: 01111a97bf3c901419793dd48b54d6a2, type: 3}
+  - {fileID: 8457735439854830168, guid: 78866219ba66da346bb351ebeb86cbb7, type: 3}
+  - {fileID: 2299834350981120724, guid: 2d5ff9fbb7aec8345bdae79f13f14f5f, type: 3}
+  - {fileID: 8171998104344632873, guid: 137cdac6c0d0d464ab6b007140d5d1b6, type: 3}
+  - {fileID: 6018017269597031203, guid: d02671884027c9c4182a5c24ea9c0728, type: 3}
+  - {fileID: 1837822585148604419, guid: 235cd1552cc86b848803ef9e23b161f8, type: 3}
+  ladyAbilities:
+  - {fileID: 2056082994495186229, guid: d00f68f626be05248b2c93d7ea3d7cb2, type: 3}
+  - {fileID: 6828563024580924658, guid: da96e5a41861f2a4f8f5782529db24e4, type: 3}
+  - {fileID: 8880541642002257871, guid: 45dc03dfd28968945a22d13b8f97987a, type: 3}
+  - {fileID: 999973526784948001, guid: 738dc1b4f0fea7e4b85edf28a428c1cd, type: 3}
+  - {fileID: 3826399711599266311, guid: 24769ec0dc38baa4da25646c5fda1050, type: 3}
+  - {fileID: 1391776378584653910, guid: a206346ad4766034b83235b5b56e640a, type: 3}
+  - {fileID: 2394188612280657146, guid: 678cb6166cfa4924caa64bdd9b0de73e, type: 3}
+  - {fileID: 8046748823309380036, guid: bf2cef9a535c07e48b6de14269507122, type: 3}
+  - {fileID: 5644452349574612328, guid: 49d29ccc2a09e924c87ac78db821e37d, type: 3}
+  - {fileID: 1564151083193558867, guid: f230e841b16bc3743a9545db11e32e77, type: 3}
+  musicianAbilities:
+  - {fileID: 5933343037109542852, guid: 5115b8f2a11a82b478aae4a57b19f9e4, type: 3}
+  - {fileID: 74805242686097007, guid: 646f4f8b7bd46e14bb7caa9f0fdc6140, type: 3}
+  - {fileID: 6803685919867952137, guid: e842f9efc20c4054e998a932d74b5b22, type: 3}
+  - {fileID: 8280649453725977716, guid: e1886b9c00787a141a213426d67f80ff, type: 3}
+  - {fileID: 6785339905966590979, guid: 8f5af893b2f6920488cbaa4c03d483c0, type: 3}
+  - {fileID: 4192902237944482193, guid: fb57811d4ab08424ab54c1f17e9a193a, type: 3}
+  - {fileID: 2989059901296859592, guid: ae03297c4a8d77d43974677bec07cecb, type: 3}
+  - {fileID: 2510107267808551329, guid: 41ae8f0d3a14bce44888436c6a734a6e, type: 3}
+  - {fileID: 2815557506508326829, guid: 8cdbc68c7fb3ad648b6b42b3cd6bc54d, type: 3}
+  - {fileID: 3716831287259582352, guid: 43e31c0a949ba89448f788fd6602e475, type: 3}
+  monnaAbilities:
+  - {fileID: 8281781125253733875, guid: 821db092e5b8da84b825f42e84b96752, type: 3}
+  - {fileID: 8044368089630601474, guid: 85898d0b67b61df48bdf921c609bcaa1, type: 3}
+  - {fileID: 4844513583128271902, guid: 203edf73fa2c4e74586206d33617f7f5, type: 3}
+  - {fileID: 4679600313430452367, guid: 214a39936e41570458c7df7ab7063f0f, type: 3}
+  - {fileID: 8911650123275205325, guid: 1c82c3b9751beb943aa4dc0385743975, type: 3}
+  - {fileID: 4592017557145082745, guid: 75cb350571923e4459ccd301101bb1c5, type: 3}
+  - {fileID: 4562614247930667211, guid: 1da0452a466def84a9a8fc3cb7eab1df, type: 3}
+  - {fileID: 1976459361520086306, guid: 9bac699d285cbe843885330d9bfc6446, type: 3}
+  - {fileID: 9126414813911633979, guid: 9aaf28ca28ea04d408202d51e2f65683, type: 3}
+  - {fileID: 3158683550178495916, guid: 3da9345c043cd20439852c67199c6279, type: 3}
+  allCharacters:
+  - partyCharacter: 1
+    characterName: 
+    level: 0
+    portrait: {fileID: 0}
+    baseStats:
+      hp: 0
+      agility: 0
+      strength: 0
+      magic: 0
+      accuracy: 0
+    equipmentStats:
+      hp: 0
+      agility: 0
+      strength: 0
+      magic: 0
+      accuracy: 0
+    isUnlocked: 0
+    characterAbilities: []
+  activeParty: 
+  activeCharacter: 1

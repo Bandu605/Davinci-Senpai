@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdc100ae6fe83f143a8a705b4433fb86, type: 3}
+  m_Name: Shadow_Whisperer
+  m_EditorClassIdentifier: Assembly-CSharp::EnemySO
+  enemyType: 2
+  enemyName: Shadow Whisperer
+  enemyPrefab: {fileID: 727022358413607235, guid: 9367ba6578db10c4b88f644b03554bab, type: 3}
+  level: 1
+  baseStats:
+  - hp: 100
+    agility: 20
+    strength: 5
+    magic: 25
+    accuracy: 45
+  - hp: 150
+    agility: 24
+    strength: 6
+    magic: 30
+    accuracy: 54
+  - hp: 200
+    agility: 30
+    strength: 7
+    magic: 37
+    accuracy: 67
+  abilities:
+  - {fileID: 11400000, guid: c4bfa67332f2b374ab8916a99259f466, type: 2}
+  - {fileID: 11400000, guid: a39d9ca943cca48479832fc38d0f6953, type: 2}
+  - {fileID: 11400000, guid: 6ad3dd6febb6791439aeb490667265bd, type: 2}

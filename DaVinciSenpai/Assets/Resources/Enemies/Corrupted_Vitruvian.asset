@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdc100ae6fe83f143a8a705b4433fb86, type: 3}
+  m_Name: Corrupted_Vitruvian
+  m_EditorClassIdentifier: Assembly-CSharp::EnemySO
+  enemyType: 4
+  enemyName: Corrupted Vitruvian
+  enemyPrefab: {fileID: 5671916787720185530, guid: 49d06bebd70573e43a1d6d7193c1f74a, type: 3}
+  level: 1
+  baseStats:
+  - hp: 1200
+    agility: 18
+    strength: 55
+    magic: 8
+    accuracy: 55
+  - hp: 1800
+    agility: 21
+    strength: 66
+    magic: 9
+    accuracy: 66
+  - hp: 2400
+    agility: 26
+    strength: 82
+    magic: 12
+    accuracy: 82
+  abilities:
+  - {fileID: 11400000, guid: bbb2ef8e9dfe349408119d9b0e11ccca, type: 2}
+  - {fileID: 11400000, guid: 993aae85670f22245958575c5f09e1d6, type: 2}
+  - {fileID: 11400000, guid: 890031521c5d2da4c991ef06162f4d48, type: 2}
+  - {fileID: 11400000, guid: 4581aebd68a92d845af92f3118f82f1b, type: 2}
+  - {fileID: 11400000, guid: c65f08f1ddb3781449b62402cc2d83ff, type: 2}
